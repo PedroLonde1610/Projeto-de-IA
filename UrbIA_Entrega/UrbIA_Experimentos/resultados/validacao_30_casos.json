@@ -1,0 +1,52 @@
+{
+  "v2": {
+    "acuracia": 0.8,
+    "macro_f1": 0.798,
+    "matriz_confusao": [
+      [
+        7,
+        2,
+        1
+      ],
+      [
+        1,
+        8,
+        1
+      ],
+      [
+        1,
+        0,
+        9
+      ]
+    ],
+    "altas_classificadas_como_baixa": 1,
+    "recall_alta": 0.7
+  },
+  "v3": {
+    "acuracia": 0.8667,
+    "macro_f1": 0.8664,
+    "matriz_confusao": [
+      [
+        9,
+        1,
+        0
+      ],
+      [
+        1,
+        8,
+        1
+      ],
+      [
+        1,
+        0,
+        9
+      ]
+    ],
+    "altas_classificadas_como_baixa": 0,
+    "recall_alta": 0.9
+  },
+  "total_testes": 30,
+  "alertas_seguranca": 5,
+  "revisoes_humanas": 21,
+  "tipo": "Teste diagnostico com 30 textos sinteticos, rotulos provisórios e sem repeticao textual exata em relacao ao treinamento"
+}

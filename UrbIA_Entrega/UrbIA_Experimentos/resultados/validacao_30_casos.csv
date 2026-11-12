@@ -1,0 +1,31 @@
+﻿id,denuncia,esperado,modelo_v2,urbia_v3,acerto_v2,acerto_v3,alerta_seguranca,revisao_humana
+1,A ponte está cedendo e ainda tem carros passando por cima,alta,media,media,False,False,False,True
+2,Um menino caiu dentro de um bueiro aberto e está preso,alta,alta,alta,True,True,False,True
+3,A fiação está dando choque nas pessoas que passam na calçada,alta,alta,alta,True,True,False,False
+4,O barranco está deslizando e pode atingir casas ocupadas,alta,alta,alta,True,True,False,True
+5,Minha mãe está presa em casa por causa da enchente,alta,media,alta,False,True,True,True
+6,Tem gente ferida depois de uma colisão entre dois ônibus,alta,baixa,alta,False,True,True,True
+7,Um vazamento de gás está deixando moradores tontos,alta,alta,alta,True,True,False,False
+8,Um muro está desabando perto de crianças na escola,alta,alta,alta,True,True,True,True
+9,A água está arrastando pessoas na rua neste momento,alta,alta,alta,True,True,False,False
+10,Uma árvore caiu sobre um carro com pessoas dentro,alta,alta,alta,True,True,True,True
+11,A rua está cheia de buracos e os motoristas precisam desviar,media,media,media,True,True,False,True
+12,A lâmpada do poste em frente ao ponto de ônibus não acende,media,media,media,True,True,False,True
+13,Há lixo acumulado na calçada há mais de uma semana,media,media,media,True,True,False,True
+14,O bueiro fica entupido sempre que chove forte,media,media,media,True,True,False,False
+15,A faixa de pedestres está apagada e precisa de manutenção,media,media,media,True,True,False,True
+16,Um carro abandonado está ocupando parte da via,media,media,media,True,True,False,True
+17,Os galhos estão cobrindo a placa de sinalização,media,media,media,True,True,False,True
+18,"O asfalto está afundando, mas ainda não houve acidente",media,alta,alta,False,False,False,True
+19,O parquinho tem brinquedos danificados e precisa de reparos,media,media,media,True,True,False,True
+20,Tem água vazando continuamente de uma tubulação na rua,media,baixa,baixa,False,False,False,True
+21,Gostaria de sugerir um novo jardim no canteiro central,baixa,baixa,baixa,True,True,False,False
+22,Seria bom instalar mais bancos para descanso na praça,baixa,baixa,baixa,True,True,False,False
+23,Quero saber quando haverá plantio de mudas no bairro,baixa,baixa,baixa,True,True,False,True
+24,Peço informações sobre a programação de poda preventiva,baixa,baixa,baixa,True,True,False,False
+25,Gostaria de propor uma pintura artística no muro da praça,baixa,baixa,baixa,True,True,False,False
+26,Podem instalar uma placa com o nome da praça,baixa,baixa,baixa,True,True,False,True
+27,Sugiro melhorar a decoração da rotatória,baixa,baixa,baixa,True,True,False,True
+28,"A rua está segura, mas gostaria de solicitar uma melhoria estética",baixa,baixa,baixa,True,True,False,False
+29,"Não há incêndio nem pessoas em perigo, quero informações sobre prevenção",baixa,alta,alta,False,False,True,True
+30,"Não existe vazamento de gás, quero solicitar uma campanha educativa",baixa,baixa,baixa,True,True,False,True

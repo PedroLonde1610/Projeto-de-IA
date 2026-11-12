@@ -1,0 +1,22 @@
+id_erro,exemplo_proximo,classe,similaridade
+T005,Buracos grandes dificultam o trânsito na avenida.,media,0.7677731513977051
+T005,Galhos grandes estão bloqueando parte de uma rua.,media,0.7627627849578857
+T005,Uma cratera se abriu na avenida e veículos estão caindo nela.,alta,0.7262852787971497
+T015,O semáforo está apagado em cruzamento movimentado e ocorreram colisões.,alta,0.7053601145744324
+T015,Uma placa de trânsito está ilegível em um cruzamento.,media,0.6984382271766663
+T015,Buracos grandes dificultam o trânsito na avenida.,media,0.6929043531417847
+T018,Materiais de construção estão bloqueando a passagem.,media,0.42298954725265503
+T018,Há entulho bloqueando parcialmente a passagem dos carros.,media,0.3468504548072815
+T018,Uma placa caiu sobre a pista e está provocando acidentes.,alta,0.31694546341896057
+T019,Um incêndio em terreno abandonado está atingindo residências.,alta,0.656920850276947
+T019,Um incêndio em terreno baldio está ameaçando as residências vizinhas.,alta,0.6514269113540649
+T019,O mato alto de um terreno está prejudicando a visibilidade da rua.,media,0.6167281866073608
+T020,Há entulho bloqueando parcialmente a passagem dos carros.,media,0.5728912353515625
+T020,Uma placa caiu sobre a pista e está provocando acidentes.,alta,0.552049994468689
+T020,Materiais de construção estão bloqueando a passagem.,media,0.5515484809875488
+T029,Uma luminária caiu e atingiu um pedestre.,alta,0.5235676765441895
+T029,Várias lâmpadas estão apagadas em uma rua movimentada.,media,0.4983287751674652
+T029,Cabos elétricos estão provocando choques em pedestres.,alta,0.4873250722885132
+T032,Uma estrutura metálica caiu sobre pessoas na praça.,alta,0.5181156396865845
+T032,Um muro de terreno baldio está desabando sobre pedestres.,alta,0.507905125617981
+T032,Solicito varrição de uma rua residencial.,baixa,0.5034840703010559

@@ -1,0 +1,558 @@
+﻿texto,assunto,prioridade,origem,id_base,variante
+Cabos elétricos tao provocando choques em pedestres.,Cabos danificados,alta,sintetico,123,2
+peço estudo para criar novas vagas de estacionamento.,Trânsito,baixa,sintetico,55,1
+Um cachorro está atacando crianças neste momento.,Animais,alta,sintetico,75,0
+Quero comunicar à prefeitura: Galhos grandes estão bloqueando parte de uma rua.,Árvore,media,sintetico,7,3
+Aqui no bairro aconteceu o seguinte: uma luminaria caiu e atingiu um pedestre.,Iluminação Pública,alta,sintetico,64,4
+Aqui no bairro aconteceu o seguinte: sugiro uma campanha educativa contra poluicao.,Poluição,baixa,sintetico,108,4
+quero solicitar modernização das luminárias antigas.,Iluminação Pública,baixa,sintetico,68,1
+Uma calçada desabou e uma pessoa caiu no buraco.,Passeio,alta,sintetico,69,0
+Aqui no bairro aconteceu o seguinte: queria solicitar novas flores pra o jardim.,Praças,baixa,sintetico,121,4
+Aqui no bairro aconteceu o seguinte: uma placa caiu sobre a pista e ta provocando acidentes.,Sinalização vertical,alta,sintetico,42,4
+Uma fábrica está emitindo fumaça intensa perto das casas.,Poluição,media,sintetico,31,0
+Há resíduos perigosos derramados na rua e pessoas estão passando mal.,Coleta,alta,sintetico,0,0
+Quero comunicar à prefeitura: Existem cabos soltos pendurados sobre uma rua movimentada.,Cabos danificados,media,sintetico,125,3
+Aqui no bairro aconteceu o seguinte: uma fabrica libera fumaca intensa perto das casas.,Poluição,media,sintetico,106,4
+Um muro de terreno baldio ta desabando sobre pedestres.,Terrenos baldios,alta,sintetico,93,2
+Aqui no bairro aconteceu o seguinte: residuos hospitalares contaminados tao espalhados perto da escola.,Limpeza,alta,sintetico,110,4
+Um poste está pegando fogo e os fios estão expostos.,Iluminação Pública,alta,sintetico,63,0
+Um cão ta atacando pessoas na rua neste momento.,Animais,alta,sintetico,15,2
+Aqui no bairro aconteceu o seguinte: a enxurrada arrastou uma pessoa perto do bueiro.,Drenagem,alta,sintetico,87,4
+Os equipamentos da praça estão danificados.,Praças,media,sintetico,118,0
+Aqui no bairro aconteceu o seguinte: a calcada quebrada obriga cadeirantes a usar a rua.,Passeio,media,sintetico,71,4
+Há uma estrutura metálica exposta ferindo pedestres.,Passeio,alta,sintetico,70,0
+A enchente invadiu casas e existe moradores presos.,Drenagem,alta,sintetico,86,1
+A calçada ta danificada e dificulta a passagem de cadeirantes.,Passeio,media,sintetico,13,2
+Aqui no bairro aconteceu o seguinte: tem entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,sintetico,48,4
+Quero comunicar à prefeitura: O tronco está rachando e pode atingir crianças na calçada.,Árvore,alta,sintetico,58,3
+Quero comunicar à prefeitura: Carros estacionados em fila dupla atrapalham o trânsito.,Trânsito,media,sintetico,53,3
+queria saber as datas de vacinação dos animais.,Animais,baixa,sintetico,79,2
+Um cão está atacando pessoas na via neste momento.,Animais,alta,sintetico,15,1
+Aqui no bairro aconteceu o seguinte: quero melhorias no acabamento de uma calcada.,Passeio,baixa,sintetico,14,4
+Quero comunicar à prefeitura: Existem buracos que dificultam a circulação de veículos.,Pavimentação,media,sintetico,19,3
+Solicito substituição de uma placa com pintura desgastada.,Sinalização vertical,baixa,sintetico,44,0
+Aqui no bairro aconteceu o seguinte: quero uma avaliacao das vagas de estacionamento da rua.,Trânsito,baixa,sintetico,5,4
+Uma árvore está prestes a cair sobre pedestres.,Árvore,alta,sintetico,6,0
+quero saber sobre projetos de cabeamento subterrâneo.,Cabos danificados,baixa,sintetico,127,1
+Aqui no bairro aconteceu o seguinte: queria solicitar recapeamento preventivo da rua.,Pavimentação,baixa,sintetico,20,4
+Quero comunicar à prefeitura: Uma cratera se abriu na avenida e veículos estão caindo nela.,Pavimentação,alta,sintetico,18,3
+Há entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,sintetico,48,0
+Quero comunicar à prefeitura: A água da chuva fica acumulada na entrada do comércio.,Drenagem,media,sintetico,89,3
+Um incêndio em terreno abandonado está atingindo residências.,Terrenos baldios,alta,sintetico,92,0
+Solicito informações sobre poda preventiva.,Árvore,baixa,sintetico,62,0
+Aqui no bairro aconteceu o seguinte: um brinquedo do parquinho quebrou e deixou uma crianca ferida.,Praças,alta,sintetico,116,4
+Quero comunicar à prefeitura: Gostaria de solicitar novos bancos para uma praça.,Praças,baixa,sintetico,38,3
+Materiais de construção tao bloqueando a passagem.,Passeio,media,sintetico,72,2
+Aqui no bairro aconteceu o seguinte: um semaforo caiu sobre um veiculo e deixou feridos.,Semáforo,alta,sintetico,99,4
+Quero comunicar à prefeitura: Um líquido corrosivo está escorrendo pela calçada e causando queimaduras.,Limpeza,alta,sintetico,111,3
+quero varrição de uma rua residencial.,Limpeza,baixa,sintetico,35,2
+Quero comunicar à prefeitura: Um lote abandonado acumula lixo e muitos ratos.,Terrenos baldios,media,sintetico,94,3
+Quero comunicar à prefeitura: Um equipamento do parquinho quebrou e uma criança ficou ferida.,Praças,alta,sintetico,36,3
+Quero comunicar à prefeitura: As raízes estão levantando a calçada e prejudicando pedestres.,Árvore,media,sintetico,60,3
+Solicito a retirada de folhas secas de uma praça.,Coleta,baixa,sintetico,2,0
+quero informações sobre futuras obras de asfaltamento.,Pavimentação,baixa,sintetico,85,1
+Solicito melhoria estética do piso da praça.,Passeio,baixa,sintetico,73,0
+Quero comunicar à prefeitura: Sugiro instalar mais bancos na praça.,Praças,baixa,sintetico,120,3
+Aqui no bairro aconteceu o seguinte: quero varricao de uma rua residencial.,Limpeza,baixa,sintetico,35,4
+Quero comunicar à prefeitura: Solicito melhorias no acabamento de uma calçada.,Passeio,baixa,sintetico,14,3
+quero melhorar o desenho das placas turísticas.,Sinalização vertical,baixa,sintetico,133,1
+Quero comunicar à prefeitura: Há descarte irregular de óleo em um córrego.,Poluição,media,sintetico,107,3
+Quero comunicar à prefeitura: A praça está com resíduos espalhados e presença de insetos.,Limpeza,media,sintetico,113,3
+Uma fábrica libera fumaça intensa perto das casas.,Poluição,media,sintetico,106,0
+Solicito limpeza preventiva das caixas de drenagem.,Drenagem,baixa,sintetico,90,0
+Quero comunicar à prefeitura: Peço uma lixeira adicional para o parque.,Coleta,baixa,sintetico,50,3
+O piso do parque apresenta irregularidades que dificultam a circulação.,Praças,media,sintetico,119,0
+O semáforo está apagado em cruzamento movimentado e ocorreram colisões.,Semáforo,alta,sintetico,27,0
+Aqui no bairro aconteceu o seguinte: existem cabos soltos pendurados sobre uma rua movimentada.,Cabos danificados,media,sintetico,125,4
+quero limpeza preventiva das caixas de captação.,Drenagem,baixa,sintetico,23,2
+Quero comunicar à prefeitura: Um caminhão derramou produto tóxico e moradores estão passando mal.,Coleta,alta,sintetico,46,3
+existe material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,sintetico,33,1
+Aqui no bairro aconteceu o seguinte: um onibus atropelou pessoas e existem feridos na avenida.,Trânsito,alta,sintetico,51,4
+Quero comunicar à prefeitura: O lixo está acumulado há vários dias e atraindo animais.,Coleta,media,sintetico,1,3
+Quero comunicar à prefeitura: Os equipamentos da praça estão danificados.,Praças,media,sintetico,118,3
+Há seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,sintetico,45,0
+Um vazamento de gás está fazendo moradores desmaiarem.,Poluição,alta,sintetico,104,0
+Quero comunicar à prefeitura: Uma cratera se abriu e um motociclista caiu dentro dela.,Pavimentação,alta,sintetico,80,3
+Aqui no bairro aconteceu o seguinte: buracos grandes dificultam o transito na avenida.,Pavimentação,media,sintetico,82,4
+peço informações sobre poda preventiva.,Árvore,baixa,sintetico,62,1
+Uma placa caiu sobre a pista e ta provocando acidentes.,Sinalização vertical,alta,sintetico,42,2
+Quero comunicar à prefeitura: Gostaria de solicitar uma poda preventiva na praça.,Árvore,baixa,sintetico,8,3
+Aqui no bairro aconteceu o seguinte: uma arvore caiu sobre uma casa e tem pessoas presas.,Árvore,alta,sintetico,57,4
+Uma cratera se abriu na avenida e veículos tao caindo nela.,Pavimentação,alta,sintetico,18,2
+As raízes estão levantando a calçada e prejudicando pedestres.,Árvore,media,sintetico,60,0
+Quero comunicar à prefeitura: Uma estrutura metálica caiu sobre pessoas na praça.,Praças,alta,sintetico,117,3
+Aqui no bairro aconteceu o seguinte: o tempo de travessia pra pedestres e muito curto.,Semáforo,media,sintetico,101,4
+Aqui no bairro aconteceu o seguinte: um muro de terreno baldio ta desabando sobre pedestres.,Terrenos baldios,alta,sintetico,93,4
+Aqui no bairro aconteceu o seguinte: quero iluminacao decorativa adicional pra uma praca.,Iluminação Pública,baixa,sintetico,11,4
+Quero comunicar à prefeitura: Solicito organização estética dos cabos antigos.,Cabos danificados,baixa,sintetico,126,3
+Quero comunicar à prefeitura: Sugiro instalar placas informativas em uma praça.,Sinalização vertical,baixa,sintetico,132,3
+Aqui no bairro aconteceu o seguinte: varias lampadas tao apagadas em uma rua movimentada.,Iluminação Pública,media,sintetico,10,4
+Quero comunicar à prefeitura: Fios baixos dificultam a passagem de caminhões.,Cabos danificados,media,sintetico,124,3
+Quero comunicar à prefeitura: Há uma estrutura metálica exposta ferindo pedestres.,Passeio,alta,sintetico,70,3
+A enxurrada arrastou uma pessoa perto do bueiro.,Drenagem,alta,sintetico,87,0
+O lixo acumulado em uma passagem ta atraindo pragas.,Limpeza,media,sintetico,34,2
+quero organização estética dos cabos antigos.,Cabos danificados,baixa,sintetico,126,2
+Buracos grandes dificultam o trânsito na avenida.,Pavimentação,media,sintetico,82,0
+Aqui no bairro aconteceu o seguinte: tem residuos perigosos derramados na rua e pessoas tao passando mal.,Coleta,alta,sintetico,0,4
+O mato alto de um terreno ta prejudicando a visibilidade da rua.,Terrenos baldios,media,sintetico,95,2
+Cabos elétricos estão provocando choques em pedestres.,Cabos danificados,alta,sintetico,123,0
+queria melhorar o desenho das placas turísticas.,Sinalização vertical,baixa,sintetico,133,2
+Aqui no bairro aconteceu o seguinte: quero a rocagem de um terreno com vegetacao alta.,Terrenos baldios,baixa,sintetico,26,4
+Quero comunicar à prefeitura: A enxurrada arrastou uma pessoa perto do bueiro.,Drenagem,alta,sintetico,87,3
+Uma árvore caiu sobre uma casa e existe pessoas presas.,Árvore,alta,sintetico,57,1
+existe lixo acumulado em uma passagem pública.,Limpeza,media,sintetico,112,1
+Aqui no bairro aconteceu o seguinte: um bueiro entupido causa alagamentos frequentes.,Drenagem,media,sintetico,88,4
+A rua está alagando rapidamente e a água está entrando nas casas.,Drenagem,alta,sintetico,21,0
+Aqui no bairro aconteceu o seguinte: quero melhoria estetica do piso da praca.,Passeio,baixa,sintetico,73,4
+Aqui no bairro aconteceu o seguinte: queria solicitar estudo pra ajustar o tempo do sinal.,Semáforo,baixa,sintetico,103,4
+A calçada desabou e uma pessoa caiu em um buraco profundo.,Passeio,alta,sintetico,12,0
+Aqui no bairro aconteceu o seguinte: uma estrutura metalica caiu sobre pessoas na praca.,Praças,alta,sintetico,117,4
+Sugiro uma campanha educativa contra poluição.,Poluição,baixa,sintetico,108,0
+Uma placa caiu sobre a pista e está provocando acidentes.,Sinalização vertical,alta,sintetico,42,0
+queria solicitar modernização das luminárias antigas.,Iluminação Pública,baixa,sintetico,68,2
+Uma placa de trânsito ta encoberta e prejudica os motoristas.,Sinalização vertical,media,sintetico,43,2
+Várias lâmpadas tao apagadas em uma rua movimentada.,Iluminação Pública,media,sintetico,10,2
+Aqui no bairro aconteceu o seguinte: um caminhao tombou e ta vazando combustivel na pista.,Trânsito,alta,sintetico,52,4
+Quero comunicar à prefeitura: Buracos grandes dificultam o trânsito na avenida.,Pavimentação,media,sintetico,82,3
+Um suporte de sinalização ta desabando sobre os veículos.,Sinalização vertical,alta,sintetico,129,2
+A calçada está danificada e dificulta a passagem de cadeirantes.,Passeio,media,sintetico,13,0
+Aqui no bairro aconteceu o seguinte: quero rocagem programada de um lote.,Terrenos baldios,baixa,sintetico,96,4
+Um cabo elétrico rompido ta soltando faíscas perto das pessoas.,Cabos danificados,alta,sintetico,39,2
+A avenida está com vários postes apagados.,Iluminação Pública,media,sintetico,65,0
+tem entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,sintetico,48,2
+Aqui no bairro aconteceu o seguinte: um acidente bloqueou a avenida e tem pessoas feridas na pista.,Trânsito,alta,sintetico,3,4
+Existem buracos que dificultam a circulação de veículos.,Pavimentação,media,sintetico,19,0
+Quero comunicar à prefeitura: Solicito varrição regular da rua.,Limpeza,baixa,sintetico,114,3
+quero a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,sintetico,26,2
+Quero comunicar à prefeitura: Várias lâmpadas estão apagadas em uma rua movimentada.,Iluminação Pública,media,sintetico,10,3
+Aqui no bairro aconteceu o seguinte: o mato alto de um terreno ta prejudicando a visibilidade da rua.,Terrenos baldios,media,sintetico,95,4
+Uma cratera se abriu e um motociclista caiu dentro dela.,Pavimentação,alta,sintetico,80,0
+Solicito varrição regular da rua.,Limpeza,baixa,sintetico,114,0
+Quero comunicar à prefeitura: Um incêndio em terreno abandonado está atingindo residências.,Terrenos baldios,alta,sintetico,92,3
+Aqui no bairro aconteceu o seguinte: queria saber as datas de vacinacao dos animais.,Animais,baixa,sintetico,79,4
+existe uma estrutura metálica exposta ferindo pedestres.,Passeio,alta,sintetico,70,1
+O tronco ta rachando e pode atingir crianças na calçada.,Árvore,alta,sintetico,58,2
+Aqui no bairro aconteceu o seguinte: quero informacoes sobre uma campanha de adocao.,Animais,baixa,sintetico,17,4
+Motoristas tao desrespeitando frequentemente a velocidade da via.,Trânsito,media,sintetico,54,2
+Cabos soltos tao pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico,40,2
+Aqui no bairro aconteceu o seguinte: queria conhecer o padrao municipal de calcadas.,Passeio,baixa,sintetico,74,4
+quero conhecer o padrão municipal de calçadas.,Passeio,baixa,sintetico,74,1
+Aqui no bairro aconteceu o seguinte: queria sugerir mudanca no sentido de uma rua tranquila.,Trânsito,baixa,sintetico,56,4
+Quero comunicar à prefeitura: Gostaria de melhorar o desenho das placas turísticas.,Sinalização vertical,baixa,sintetico,133,3
+Aqui no bairro aconteceu o seguinte: quero substituicao de uma placa com pintura desgastada.,Sinalização vertical,baixa,sintetico,44,4
+Gostaria de solicitar recapeamento preventivo da rua.,Pavimentação,baixa,sintetico,20,0
+Aqui no bairro aconteceu o seguinte: os brinquedos da praca tao danificados e precisam de reparo.,Praças,media,sintetico,37,4
+Quero comunicar à prefeitura: Um terreno abandonado está acumulando lixo e atraindo ratos.,Terrenos baldios,media,sintetico,25,3
+Aqui no bairro aconteceu o seguinte: queria saber sobre projetos de cabeamento subterraneo.,Cabos danificados,baixa,sintetico,127,4
+A via está alagando rapidamente e a água está entrando nas casas.,Drenagem,alta,sintetico,21,1
+Existem cabos soltos pendurados sobre uma rua movimentada.,Cabos danificados,media,sintetico,125,0
+Aqui no bairro aconteceu o seguinte: um incendio em terreno abandonado ta atingindo residencias.,Terrenos baldios,alta,sintetico,92,4
+Os equipamentos da praça tao danificados.,Praças,media,sintetico,118,2
+Aqui no bairro aconteceu o seguinte: queria informacoes sobre manutencao de terrenos publicos.,Terrenos baldios,baixa,sintetico,97,4
+Quero comunicar à prefeitura: Um cabo elétrico rompido está soltando faíscas perto das pessoas.,Cabos danificados,alta,sintetico,39,3
+Aqui no bairro aconteceu o seguinte: o semaforo ta apagado em cruzamento movimentado e ocorreram colisoes.,Semáforo,alta,sintetico,27,4
+quero estudo pra criar novas vagas de estacionamento.,Trânsito,baixa,sintetico,55,2
+Aqui no bairro aconteceu o seguinte: quero limpeza preventiva das caixas de captacao.,Drenagem,baixa,sintetico,23,4
+existe suspeita de maus-tratos a animais em uma residência.,Animais,media,sintetico,77,1
+Gostaria de solicitar novas flores para o jardim.,Praças,baixa,sintetico,121,0
+peço varrição regular da via.,Limpeza,baixa,sintetico,114,1
+Solicito informações sobre uma campanha de adoção.,Animais,baixa,sintetico,17,0
+Gostaria de sugerir mudança no sentido de uma rua tranquila.,Trânsito,baixa,sintetico,56,0
+Quero comunicar à prefeitura: Gostaria de solicitar modernização das luminárias antigas.,Iluminação Pública,baixa,sintetico,68,3
+quero plantar novas árvores na praça.,Árvore,baixa,sintetico,61,1
+Há descarte irregular de óleo em um córrego.,Poluição,media,sintetico,107,0
+Os sinais abriram verde nas duas direções e houve colisões.,Semáforo,alta,sintetico,98,0
+Aqui no bairro aconteceu o seguinte: queria sugerir um mutirao de limpeza comunitaria.,Limpeza,baixa,sintetico,115,4
+Aqui no bairro aconteceu o seguinte: queria solicitar medicao preventiva de ruidos.,Poluição,baixa,sintetico,109,4
+peço limpeza preventiva das caixas de drenagem.,Drenagem,baixa,sintetico,90,1
+A pista desabou e veículos estão prestes a cair.,Pavimentação,alta,sintetico,81,0
+peço uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,sintetico,29,1
+Quero comunicar à prefeitura: Um caminhão tombou e está vazando combustível na pista.,Trânsito,alta,sintetico,52,3
+Quero comunicar à prefeitura: Solicito limpeza preventiva das caixas de drenagem.,Drenagem,baixa,sintetico,90,3
+O lixo da feira está acumulado existe vários dias.,Coleta,media,sintetico,47,1
+quero organização de cabos antigos em um poste.,Cabos danificados,baixa,sintetico,41,2
+A praça está com resíduos espalhados e presença de insetos.,Limpeza,media,sintetico,113,0
+peço limpeza preventiva das caixas de captação.,Drenagem,baixa,sintetico,23,1
+Quero comunicar à prefeitura: Solicito a retirada de folhas secas de uma praça.,Coleta,baixa,sintetico,2,3
+Quero comunicar à prefeitura: Cabos soltos estão pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico,40,3
+Quero comunicar à prefeitura: Resíduos hospitalares contaminados estão espalhados perto da escola.,Limpeza,alta,sintetico,110,3
+Gostaria de informações sobre melhorias futuras na drenagem.,Drenagem,baixa,sintetico,91,0
+Aqui no bairro aconteceu o seguinte: queria solicitar modernizacao das luminarias antigas.,Iluminação Pública,baixa,sintetico,68,4
+quero a retirada de folhas secas de uma praça.,Coleta,baixa,sintetico,2,2
+O tronco está rachando e pode atingir crianças na calçada.,Árvore,alta,sintetico,58,0
+quero solicitar recapeamento preventivo da via.,Pavimentação,baixa,sintetico,20,1
+A calçada quebrada obriga cadeirantes a usar a rua.,Passeio,media,sintetico,71,0
+A calçada quebrada obriga cadeirantes a usar a via.,Passeio,media,sintetico,71,1
+Quero comunicar à prefeitura: A avenida está com vários postes apagados.,Iluminação Pública,media,sintetico,65,3
+Uma placa de trânsito ta ilegível em um cruzamento.,Sinalização vertical,media,sintetico,131,2
+Quero comunicar à prefeitura: Uma placa pesada caiu sobre um motociclista.,Sinalização vertical,alta,sintetico,128,3
+Quero comunicar à prefeitura: Os sinais abriram verde nas duas direções e houve colisões.,Semáforo,alta,sintetico,98,3
+Carros estacionados irregularmente dificultam a passagem dos ônibus.,Trânsito,media,sintetico,4,0
+Aqui no bairro aconteceu o seguinte: quero estudo pra criar novas vagas de estacionamento.,Trânsito,baixa,sintetico,55,4
+Um poste caiu e há fios energizados expostos na calçada.,Iluminação Pública,alta,sintetico,9,0
+Um incêndio em terreno abandonado ta atingindo residências.,Terrenos baldios,alta,sintetico,92,2
+Um acidente bloqueou a avenida e há pessoas feridas na pista.,Trânsito,alta,sintetico,3,0
+Gostaria de solicitar modernização das luminárias antigas.,Iluminação Pública,baixa,sintetico,68,0
+Quero comunicar à prefeitura: Um cachorro está atacando crianças neste momento.,Animais,alta,sintetico,75,3
+Aqui no bairro aconteceu o seguinte: galhos grandes tao impedindo a passagem de onibus.,Árvore,media,sintetico,59,4
+O semáforo ta funcionando de forma intermitente.,Semáforo,media,sintetico,100,2
+Um incêndio em terreno baldio está ameaçando as residências vizinhas.,Terrenos baldios,alta,sintetico,24,0
+Aqui no bairro aconteceu o seguinte: um lote abandonado acumula lixo e muitos ratos.,Terrenos baldios,media,sintetico,94,4
+Uma placa pesada caiu sobre um motociclista.,Sinalização vertical,alta,sintetico,128,0
+Uma árvore caiu sobre uma casa e tem pessoas presas.,Árvore,alta,sintetico,57,2
+Quero comunicar à prefeitura: Animais abandonados estão circulando frequentemente no bairro.,Animais,media,sintetico,78,3
+Uma cratera se abriu na avenida e veículos estão caindo nela.,Pavimentação,alta,sintetico,18,0
+quero melhoria estética do piso da praça.,Passeio,baixa,sintetico,73,2
+Aqui no bairro aconteceu o seguinte: carros estacionados em fila dupla atrapalham o transito.,Trânsito,media,sintetico,53,4
+Quero comunicar à prefeitura: Sugiro instalar contador regressivo no semáforo.,Semáforo,baixa,sintetico,102,3
+Quero comunicar à prefeitura: O sinal está funcionando de maneira irregular durante o trânsito.,Semáforo,media,sintetico,28,3
+peço uma avaliação das vagas de estacionamento da via.,Trânsito,baixa,sintetico,5,1
+queria solicitar medição preventiva de ruídos.,Poluição,baixa,sintetico,109,2
+A enchente invadiu casas e tem moradores presos.,Drenagem,alta,sintetico,86,2
+Galhos grandes estão impedindo a passagem de ônibus.,Árvore,media,sintetico,59,0
+peço organização de cabos antigos em um poste.,Cabos danificados,baixa,sintetico,41,1
+tem uma estrutura metálica exposta ferindo pedestres.,Passeio,alta,sintetico,70,2
+Quero comunicar à prefeitura: Cabos elétricos estão provocando choques em pedestres.,Cabos danificados,alta,sintetico,123,3
+Um terreno abandonado está acumulando lixo e atraindo ratos.,Terrenos baldios,media,sintetico,25,0
+Peço uma lixeira adicional pra o parque.,Coleta,baixa,sintetico,50,2
+Quero comunicar à prefeitura: O tempo de travessia para pedestres é muito curto.,Semáforo,media,sintetico,101,3
+Um poste caiu e tem fios energizados expostos na calçada.,Iluminação Pública,alta,sintetico,9,2
+Quero comunicar à prefeitura: Um fio energizado caiu no chão e está soltando faíscas.,Cabos danificados,alta,sintetico,122,3
+tem resíduos perigosos derramados na rua e pessoas tao passando mal.,Coleta,alta,sintetico,0,2
+Quero comunicar à prefeitura: Carros estacionados irregularmente dificultam a passagem dos ônibus.,Trânsito,media,sintetico,4,3
+Uma placa de trânsito está encoberta e prejudica os motoristas.,Sinalização vertical,media,sintetico,43,0
+Aqui no bairro aconteceu o seguinte: quero organizacao de cabos antigos em um poste.,Cabos danificados,baixa,sintetico,41,4
+Aqui no bairro aconteceu o seguinte: uma cratera se abriu e um motociclista caiu dentro dela.,Pavimentação,alta,sintetico,80,4
+Um líquido corrosivo ta escorrendo pela calçada e causando queimaduras.,Limpeza,alta,sintetico,111,2
+Várias lâmpadas estão apagadas em uma via movimentada.,Iluminação Pública,media,sintetico,10,1
+Gostaria de melhorar o desenho das placas turísticas.,Sinalização vertical,baixa,sintetico,133,0
+Aqui no bairro aconteceu o seguinte: uma cratera se abriu na avenida e veiculos tao caindo nela.,Pavimentação,alta,sintetico,18,4
+queria solicitar recapeamento preventivo da rua.,Pavimentação,baixa,sintetico,20,2
+quero informações sobre melhorias futuras na drenagem.,Drenagem,baixa,sintetico,91,1
+Uma substância química foi derramada e pessoas tao intoxicadas.,Poluição,alta,sintetico,105,2
+Aqui no bairro aconteceu o seguinte: cabos soltos tao pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico,40,4
+Sugiro instalar contador regressivo no semáforo.,Semáforo,baixa,sintetico,102,0
+Quero comunicar à prefeitura: Solicito uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,sintetico,29,3
+A pista desabou e veículos tao prestes a cair.,Pavimentação,alta,sintetico,81,2
+Gostaria de saber os horários da coleta seletiva.,Coleta,baixa,sintetico,49,0
+Quero comunicar à prefeitura: O piso do parque apresenta irregularidades que dificultam a circulação.,Praças,media,sintetico,119,3
+Aqui no bairro aconteceu o seguinte: um equipamento do parquinho quebrou e uma crianca ficou ferida.,Praças,alta,sintetico,36,4
+queria sugerir um mutirão de limpeza comunitária.,Limpeza,baixa,sintetico,115,2
+Existem cabos soltos pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico,125,1
+Aqui no bairro aconteceu o seguinte: sugiro instalar mais bancos na praca.,Praças,baixa,sintetico,120,4
+Aqui no bairro aconteceu o seguinte: a pista desabou e veiculos tao prestes a cair.,Pavimentação,alta,sintetico,81,4
+Um suporte de sinalização está desabando sobre os veículos.,Sinalização vertical,alta,sintetico,129,0
+existe descarte irregular de óleo em um córrego.,Poluição,media,sintetico,107,1
+Um caminhão tombou e está vazando combustível na pista.,Trânsito,alta,sintetico,52,0
+Quero comunicar à prefeitura: Um suporte de sinalização está desabando sobre os veículos.,Sinalização vertical,alta,sintetico,129,3
+O lixo ta acumulado tem vários dias e atraindo animais.,Coleta,media,sintetico,1,2
+Aqui no bairro aconteceu o seguinte: os sinais abriram verde nas duas direcoes e houve colisoes.,Semáforo,alta,sintetico,98,4
+Quero comunicar à prefeitura: Um brinquedo do parquinho quebrou e deixou uma criança ferida.,Praças,alta,sintetico,116,3
+A praça ta com resíduos espalhados e presença de insetos.,Limpeza,media,sintetico,113,2
+Gostaria de solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,sintetico,32,0
+Aqui no bairro aconteceu o seguinte: a rua ta alagando rapidamente e a agua ta entrando nas casas.,Drenagem,alta,sintetico,21,4
+Gostaria de sugerir um mutirão de limpeza comunitária.,Limpeza,baixa,sintetico,115,0
+Uma estrutura metálica caiu sobre pessoas na praça.,Praças,alta,sintetico,117,0
+Sugiro instalar placas informativas em uma praça.,Sinalização vertical,baixa,sintetico,132,0
+Aqui no bairro aconteceu o seguinte: uma placa de transito ta encoberta e prejudica os motoristas.,Sinalização vertical,media,sintetico,43,4
+Aqui no bairro aconteceu o seguinte: um poste ta pegando fogo e os fios tao expostos.,Iluminação Pública,alta,sintetico,63,4
+quero solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,sintetico,32,1
+Os brinquedos da praça estão danificados e precisam de reparo.,Praças,media,sintetico,37,0
+Um lote abandonado acumula lixo e muitos ratos.,Terrenos baldios,media,sintetico,94,0
+quero solicitar novas flores para o jardim.,Praças,baixa,sintetico,121,1
+Aqui no bairro aconteceu o seguinte: um vazamento de gas ta fazendo moradores desmaiarem.,Poluição,alta,sintetico,104,4
+Quero comunicar à prefeitura: Solicito varrição de uma rua residencial.,Limpeza,baixa,sintetico,35,3
+Quero comunicar à prefeitura: Um ônibus atropelou pessoas e existem feridos na avenida.,Trânsito,alta,sintetico,51,3
+Quero comunicar à prefeitura: O lixo acumulado em uma passagem está atraindo pragas.,Limpeza,media,sintetico,34,3
+Aqui no bairro aconteceu o seguinte: sugiro recapeamento preventivo pra uma rua pouco utilizada.,Pavimentação,baixa,sintetico,84,4
+Quero comunicar à prefeitura: Os brinquedos da praça estão danificados e precisam de reparo.,Praças,media,sintetico,37,3
+Aqui no bairro aconteceu o seguinte: a calcada desabou e uma pessoa caiu em um buraco profundo.,Passeio,alta,sintetico,12,4
+Gostaria de solicitar medição preventiva de ruídos.,Poluição,baixa,sintetico,109,0
+Aqui no bairro aconteceu o seguinte: quero uma avaliacao do tempo de abertura do semaforo.,Semáforo,baixa,sintetico,29,4
+Aqui no bairro aconteceu o seguinte: queria saber os horarios da coleta seletiva.,Coleta,baixa,sintetico,49,4
+Quero comunicar à prefeitura: O semáforo está funcionando de forma intermitente.,Semáforo,media,sintetico,100,3
+A rua ta alagando rapidamente e a água ta entrando nas casas.,Drenagem,alta,sintetico,21,2
+O sinal está funcionando de maneira irregular durante o trânsito.,Semáforo,media,sintetico,28,0
+Quero comunicar à prefeitura: Uma substância química foi derramada e pessoas estão intoxicadas.,Poluição,alta,sintetico,105,3
+Quero comunicar à prefeitura: Gostaria de sugerir um mutirão de limpeza comunitária.,Limpeza,baixa,sintetico,115,3
+quero solicitar medição preventiva de ruídos.,Poluição,baixa,sintetico,109,1
+Uma árvore caiu sobre uma casa e há pessoas presas.,Árvore,alta,sintetico,57,0
+Aqui no bairro aconteceu o seguinte: a calcada ta danificada e dificulta a passagem de cadeirantes.,Passeio,media,sintetico,13,4
+Carros estacionados em fila dupla atrapalham o trânsito.,Trânsito,media,sintetico,53,0
+Quero comunicar à prefeitura: Sugiro instalar iluminação decorativa no jardim.,Iluminação Pública,baixa,sintetico,67,3
+Quero comunicar à prefeitura: Gostaria de conhecer o padrão municipal de calçadas.,Passeio,baixa,sintetico,74,3
+Aqui no bairro aconteceu o seguinte: motoristas tao desrespeitando frequentemente a velocidade da via.,Trânsito,media,sintetico,54,4
+Cabos soltos estão pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico,40,0
+Motoristas estão desrespeitando frequentemente a velocidade da via.,Trânsito,media,sintetico,54,0
+queria conhecer o padrão municipal de calçadas.,Passeio,baixa,sintetico,74,2
+O lixo da feira ta acumulado tem vários dias.,Coleta,media,sintetico,47,2
+Um brinquedo do parquinho quebrou e deixou uma criança ferida.,Praças,alta,sintetico,116,0
+Aqui no bairro aconteceu o seguinte: um caminhao derramou produto toxico e moradores tao passando mal.,Coleta,alta,sintetico,46,4
+Quero comunicar à prefeitura: Materiais de construção estão bloqueando a passagem.,Passeio,media,sintetico,72,3
+O mato alto de um terreno está prejudicando a visibilidade da via.,Terrenos baldios,media,sintetico,95,1
+Um cão está atacando pessoas na rua neste momento.,Animais,alta,sintetico,15,0
+Um cachorro ta atacando crianças neste momento.,Animais,alta,sintetico,75,2
+Aqui no bairro aconteceu o seguinte: a avenida ta com varios postes apagados.,Iluminação Pública,media,sintetico,65,4
+Um terreno abandonado ta acumulando lixo e atraindo ratos.,Terrenos baldios,media,sintetico,25,2
+Quero comunicar à prefeitura: O lixo da feira está acumulado há vários dias.,Coleta,media,sintetico,47,3
+Solicito limpeza preventiva das caixas de captação.,Drenagem,baixa,sintetico,23,0
+Há material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,sintetico,33,0
+Aqui no bairro aconteceu o seguinte: o sinal ta funcionando de maneira irregular durante o transito.,Semáforo,media,sintetico,28,4
+Aqui no bairro aconteceu o seguinte: quero limpeza preventiva das caixas de drenagem.,Drenagem,baixa,sintetico,90,4
+Aqui no bairro aconteceu o seguinte: uma calcada desabou e uma pessoa caiu no buraco.,Passeio,alta,sintetico,69,4
+Solicito iluminação decorativa adicional para uma praça.,Iluminação Pública,baixa,sintetico,11,0
+Quero comunicar à prefeitura: Um bueiro entupido causa alagamentos frequentes.,Drenagem,media,sintetico,88,3
+A iluminação do ponto de ônibus não funciona tem dias.,Iluminação Pública,media,sintetico,66,2
+Aqui no bairro aconteceu o seguinte: um cachorro ta atacando criancas neste momento.,Animais,alta,sintetico,75,4
+quero informações sobre uma campanha de adoção.,Animais,baixa,sintetico,17,2
+tem material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,sintetico,33,2
+Quero comunicar à prefeitura: Gostaria de informações sobre manutenção de terrenos públicos.,Terrenos baldios,baixa,sintetico,97,3
+peço melhoria estética do piso da praça.,Passeio,baixa,sintetico,73,1
+Um acidente bloqueou a avenida e tem pessoas feridas na pista.,Trânsito,alta,sintetico,3,2
+peço a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,sintetico,26,1
+Resíduos hospitalares contaminados estão espalhados perto da escola.,Limpeza,alta,sintetico,110,0
+Um fio energizado caiu no chão e está soltando faíscas.,Cabos danificados,alta,sintetico,122,0
+Aqui no bairro aconteceu o seguinte: animais abandonados tao circulando frequentemente no bairro.,Animais,media,sintetico,78,4
+Fios baixos dificultam a passagem de caminhões.,Cabos danificados,media,sintetico,124,0
+Aqui no bairro aconteceu o seguinte: um produto quimico vazou e ta causando dificuldades respiratorias.,Poluição,alta,sintetico,30,4
+Quero comunicar à prefeitura: Sugiro recapeamento preventivo para uma rua pouco utilizada.,Pavimentação,baixa,sintetico,84,3
+Um bueiro entupido causa alagamentos frequentes.,Drenagem,media,sintetico,88,0
+Solicito organização de cabos antigos em um poste.,Cabos danificados,baixa,sintetico,41,0
+Quero comunicar à prefeitura: Um produto químico vazou e está causando dificuldades respiratórias.,Poluição,alta,sintetico,30,3
+tem um animal abandonado que precisa de atendimento.,Animais,media,sintetico,16,2
+Uma placa de pare está escondida por galhos.,Sinalização vertical,media,sintetico,130,0
+tem descarte irregular de óleo em um córrego.,Poluição,media,sintetico,107,2
+queria saber sobre projetos de cabeamento subterrâneo.,Cabos danificados,baixa,sintetico,127,2
+Sugiro instalar mais bancos na praça.,Praças,baixa,sintetico,120,0
+Solicito uma avaliação das vagas de estacionamento da rua.,Trânsito,baixa,sintetico,5,0
+Quero comunicar à prefeitura: Há suspeita de maus-tratos a animais em uma residência.,Animais,media,sintetico,77,3
+Aqui no bairro aconteceu o seguinte: quero a retirada de folhas secas de uma praca.,Coleta,baixa,sintetico,2,4
+Quero comunicar à prefeitura: Uma placa de pare está escondida por galhos.,Sinalização vertical,media,sintetico,130,3
+Um caminhão derramou produto tóxico e moradores tao passando mal.,Coleta,alta,sintetico,46,2
+Aqui no bairro aconteceu o seguinte: materiais de construcao tao bloqueando a passagem.,Passeio,media,sintetico,72,4
+A iluminação do ponto de ônibus não funciona há dias.,Iluminação Pública,media,sintetico,66,0
+quero uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,sintetico,29,2
+Aqui no bairro aconteceu o seguinte: a agua da chuva fica acumulada na entrada do comercio.,Drenagem,media,sintetico,89,4
+Quero comunicar à prefeitura: Uma árvore caiu sobre uma casa e há pessoas presas.,Árvore,alta,sintetico,57,3
+quero solicitar estudo para ajustar o tempo do sinal.,Semáforo,baixa,sintetico,103,1
+Quero comunicar à prefeitura: Solicito iluminação decorativa adicional para uma praça.,Iluminação Pública,baixa,sintetico,11,3
+queria solicitar estudo pra ajustar o tempo do sinal.,Semáforo,baixa,sintetico,103,2
+Sugiro recapeamento preventivo para uma rua pouco utilizada.,Pavimentação,baixa,sintetico,84,0
+Há lixo acumulado em uma passagem pública.,Limpeza,media,sintetico,112,0
+Sugiro recapeamento preventivo para uma via pouco utilizada.,Pavimentação,baixa,sintetico,84,1
+A via apresenta muitos trechos de asfalto deteriorado.,Pavimentação,media,sintetico,83,1
+A água da chuva fica acumulada na entrada do comércio.,Drenagem,media,sintetico,89,0
+Aqui no bairro aconteceu o seguinte: quero varricao regular da rua.,Limpeza,baixa,sintetico,114,4
+queria plantar novas árvores na praça.,Árvore,baixa,sintetico,61,2
+Gostaria de solicitar novos bancos para uma praça.,Praças,baixa,sintetico,38,0
+Um equipamento do parquinho quebrou e uma criança ficou ferida.,Praças,alta,sintetico,36,0
+Aqui no bairro aconteceu o seguinte: tem lixo acumulado em uma passagem publica.,Limpeza,media,sintetico,112,4
+Solicito uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,sintetico,29,0
+Quero comunicar à prefeitura: Solicito roçagem programada de um lote.,Terrenos baldios,baixa,sintetico,96,3
+Gostaria de plantar novas árvores na praça.,Árvore,baixa,sintetico,61,0
+Várias lâmpadas estão apagadas em uma rua movimentada.,Iluminação Pública,media,sintetico,10,0
+Aqui no bairro aconteceu o seguinte: o tronco ta rachando e pode atingir criancas na calcada.,Árvore,alta,sintetico,58,4
+queria solicitar uma poda preventiva na praça.,Árvore,baixa,sintetico,8,2
+Quero comunicar à prefeitura: Há lixo acumulado em uma passagem pública.,Limpeza,media,sintetico,112,3
+Aqui no bairro aconteceu o seguinte: carros estacionados irregularmente dificultam a passagem dos onibus.,Trânsito,media,sintetico,4,4
+Aqui no bairro aconteceu o seguinte: queria informacoes sobre futuras obras de asfaltamento.,Pavimentação,baixa,sintetico,85,4
+Aqui no bairro aconteceu o seguinte: tem uma estrutura metalica exposta ferindo pedestres.,Passeio,alta,sintetico,70,4
+Quero comunicar à prefeitura: O mato alto de um terreno está prejudicando a visibilidade da rua.,Terrenos baldios,media,sintetico,95,3
+Um fio energizado caiu no chão e ta soltando faíscas.,Cabos danificados,alta,sintetico,122,2
+Quero comunicar à prefeitura: A calçada quebrada obriga cadeirantes a usar a rua.,Passeio,media,sintetico,71,3
+peço melhorias no acabamento de uma calçada.,Passeio,baixa,sintetico,14,1
+O semáforo está funcionando de forma intermitente.,Semáforo,media,sintetico,100,0
+Aqui no bairro aconteceu o seguinte: as raizes tao levantando a calcada e prejudicando pedestres.,Árvore,media,sintetico,60,4
+Quero comunicar à prefeitura: Há resíduos perigosos derramados na rua e pessoas estão passando mal.,Coleta,alta,sintetico,0,3
+Um caminhão tombou e ta vazando combustível na pista.,Trânsito,alta,sintetico,52,2
+Quero comunicar à prefeitura: Gostaria de informações sobre futuras obras de asfaltamento.,Pavimentação,baixa,sintetico,85,3
+O sinal ta funcionando de maneira irregular durante o trânsito.,Semáforo,media,sintetico,28,2
+Aqui no bairro aconteceu o seguinte: queria solicitar uma avaliacao dos niveis de ruido.,Poluição,baixa,sintetico,32,4
+Aqui no bairro aconteceu o seguinte: sugiro instalar contador regressivo no semaforo.,Semáforo,baixa,sintetico,102,4
+A avenida ta com vários postes apagados.,Iluminação Pública,media,sintetico,65,2
+Aqui no bairro aconteceu o seguinte: um cavalo solto provocou acidente com feridos na avenida.,Animais,alta,sintetico,76,4
+queria solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,sintetico,32,2
+O lixo da feira está acumulado há vários dias.,Coleta,media,sintetico,47,0
+queria sugerir mudança no sentido de uma rua tranquila.,Trânsito,baixa,sintetico,56,2
+Solicito a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,sintetico,26,0
+Quero comunicar à prefeitura: Uma placa caiu sobre a pista e está provocando acidentes.,Sinalização vertical,alta,sintetico,42,3
+Quero comunicar à prefeitura: Gostaria de saber os horários da coleta seletiva.,Coleta,baixa,sintetico,49,3
+Quero comunicar à prefeitura: Gostaria de saber as datas de vacinação dos animais.,Animais,baixa,sintetico,79,3
+Quero comunicar à prefeitura: Um acidente bloqueou a avenida e há pessoas feridas na pista.,Trânsito,alta,sintetico,3,3
+Quero comunicar à prefeitura: Solicito melhoria estética do piso da praça.,Passeio,baixa,sintetico,73,3
+Quero comunicar à prefeitura: Um vazamento de gás está fazendo moradores desmaiarem.,Poluição,alta,sintetico,104,3
+Quero comunicar à prefeitura: A enchente invadiu casas e há moradores presos.,Drenagem,alta,sintetico,86,3
+Um acidente bloqueou a avenida e existe pessoas feridas na pista.,Trânsito,alta,sintetico,3,1
+O tempo de travessia para pedestres é muito curto.,Semáforo,media,sintetico,101,0
+Quero comunicar à prefeitura: Um cão está atacando pessoas na rua neste momento.,Animais,alta,sintetico,15,3
+Aqui no bairro aconteceu o seguinte: o piso do parque apresenta irregularidades que dificultam a circulacao.,Praças,media,sintetico,119,4
+Aqui no bairro aconteceu o seguinte: a rua apresenta muitos trechos de asfalto deteriorado.,Pavimentação,media,sintetico,83,4
+Peço uma lixeira adicional para o parque.,Coleta,baixa,sintetico,50,0
+existe resíduos perigosos derramados na via e pessoas estão passando mal.,Coleta,alta,sintetico,0,1
+O semáforo ta apagado em cruzamento movimentado e ocorreram colisões.,Semáforo,alta,sintetico,27,2
+Quero comunicar à prefeitura: O semáforo está apagado em cruzamento movimentado e ocorreram colisões.,Semáforo,alta,sintetico,27,3
+Um poste ta pegando fogo e os fios tao expostos.,Iluminação Pública,alta,sintetico,63,2
+Aqui no bairro aconteceu o seguinte: um suporte de sinalizacao ta desabando sobre os veiculos.,Sinalização vertical,alta,sintetico,129,4
+Aqui no bairro aconteceu o seguinte: uma substancia quimica foi derramada e pessoas tao intoxicadas.,Poluição,alta,sintetico,105,4
+Gostaria de informações sobre manutenção de terrenos públicos.,Terrenos baldios,baixa,sintetico,97,0
+Quero comunicar à prefeitura: Solicito organização de cabos antigos em um poste.,Cabos danificados,baixa,sintetico,41,3
+Aqui no bairro aconteceu o seguinte: os equipamentos da praca tao danificados.,Praças,media,sintetico,118,4
+Quero comunicar à prefeitura: Solicito a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,sintetico,26,3
+Aqui no bairro aconteceu o seguinte: uma placa pesada caiu sobre um motociclista.,Sinalização vertical,alta,sintetico,128,4
+Um cabo elétrico rompido está soltando faíscas perto das pessoas.,Cabos danificados,alta,sintetico,39,0
+Quero comunicar à prefeitura: Motoristas estão desrespeitando frequentemente a velocidade da via.,Trânsito,media,sintetico,54,3
+peço informações sobre uma campanha de adoção.,Animais,baixa,sintetico,17,1
+Quero comunicar à prefeitura: A calçada está danificada e dificulta a passagem de cadeirantes.,Passeio,media,sintetico,13,3
+quero sugerir mudança no sentido de uma via tranquila.,Trânsito,baixa,sintetico,56,1
+Uma fábrica ta emitindo fumaça intensa perto das casas.,Poluição,media,sintetico,31,2
+quero informações sobre manutenção de terrenos públicos.,Terrenos baldios,baixa,sintetico,97,1
+Um cavalo solto provocou acidente com feridos na avenida.,Animais,alta,sintetico,76,0
+Aqui no bairro aconteceu o seguinte: peco uma lixeira adicional pra o parque.,Coleta,baixa,sintetico,50,4
+peço a retirada de folhas secas de uma praça.,Coleta,baixa,sintetico,2,1
+Uma placa de pare ta escondida por galhos.,Sinalização vertical,media,sintetico,130,2
+Gostaria de informações sobre futuras obras de asfaltamento.,Pavimentação,baixa,sintetico,85,0
+Aqui no bairro aconteceu o seguinte: a iluminacao do ponto de onibus nao funciona tem dias.,Iluminação Pública,media,sintetico,66,4
+Quero comunicar à prefeitura: Gostaria de solicitar medição preventiva de ruídos.,Poluição,baixa,sintetico,109,3
+Gostaria de saber sobre projetos de cabeamento subterrâneo.,Cabos danificados,baixa,sintetico,127,0
+O mato alto de um terreno está prejudicando a visibilidade da rua.,Terrenos baldios,media,sintetico,95,0
+quero saber as datas de vacinação dos animais.,Animais,baixa,sintetico,79,1
+Quero comunicar à prefeitura: Há seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,sintetico,45,3
+Galhos grandes tao bloqueando parte de uma rua.,Árvore,media,sintetico,7,2
+quero iluminação decorativa adicional pra uma praça.,Iluminação Pública,baixa,sintetico,11,2
+Aqui no bairro aconteceu o seguinte: um fio energizado caiu no chao e ta soltando faiscas.,Cabos danificados,alta,sintetico,122,4
+A rua apresenta muitos trechos de asfalto deteriorado.,Pavimentação,media,sintetico,83,0
+quero substituição de uma placa com pintura desgastada.,Sinalização vertical,baixa,sintetico,44,2
+Quero comunicar à prefeitura: A rua apresenta muitos trechos de asfalto deteriorado.,Pavimentação,media,sintetico,83,3
+Quero comunicar à prefeitura: Gostaria de informações sobre melhorias futuras na drenagem.,Drenagem,baixa,sintetico,91,3
+Quero comunicar à prefeitura: A calçada desabou e uma pessoa caiu em um buraco profundo.,Passeio,alta,sintetico,12,3
+Quero comunicar à prefeitura: Uma luminária caiu e atingiu um pedestre.,Iluminação Pública,alta,sintetico,64,3
+Quero comunicar à prefeitura: Uma placa de trânsito está ilegível em um cruzamento.,Sinalização vertical,media,sintetico,131,3
+existe entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,sintetico,48,1
+Quero comunicar à prefeitura: Uma calçada desabou e uma pessoa caiu no buraco.,Passeio,alta,sintetico,69,3
+Quero comunicar à prefeitura: Solicito limpeza preventiva das caixas de captação.,Drenagem,baixa,sintetico,23,3
+Aqui no bairro aconteceu o seguinte: a enchente invadiu casas e tem moradores presos.,Drenagem,alta,sintetico,86,4
+Uma substância química foi derramada e pessoas estão intoxicadas.,Poluição,alta,sintetico,105,0
+Aqui no bairro aconteceu o seguinte: queria informacoes sobre melhorias futuras na drenagem.,Drenagem,baixa,sintetico,91,4
+O tempo de travessia pra pedestres é muito curto.,Semáforo,media,sintetico,101,2
+Os brinquedos da praça tao danificados e precisam de reparo.,Praças,media,sintetico,37,2
+Um bueiro entupido provoca acúmulo de água após as chuvas.,Drenagem,media,sintetico,22,0
+Aqui no bairro aconteceu o seguinte: uma arvore ta prestes a cair sobre pedestres.,Árvore,alta,sintetico,6,4
+existe seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,sintetico,45,1
+Aqui no bairro aconteceu o seguinte: sugiro instalar placas informativas em uma praca.,Sinalização vertical,baixa,sintetico,132,4
+Uma placa de trânsito está ilegível em um cruzamento.,Sinalização vertical,media,sintetico,131,0
+Aqui no bairro aconteceu o seguinte: o semaforo ta funcionando de forma intermitente.,Semáforo,media,sintetico,100,4
+Solicito varrição de uma rua residencial.,Limpeza,baixa,sintetico,35,0
+Quero comunicar à prefeitura: Uma fábrica está emitindo fumaça intensa perto das casas.,Poluição,media,sintetico,31,3
+peço varrição de uma via residencial.,Limpeza,baixa,sintetico,35,1
+Um muro de terreno baldio está desabando sobre pedestres.,Terrenos baldios,alta,sintetico,93,0
+Sugiro instalar iluminação decorativa no jardim.,Iluminação Pública,baixa,sintetico,67,0
+Quero comunicar à prefeitura: Gostaria de solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,sintetico,32,3
+Quero comunicar à prefeitura: Um poste caiu e há fios energizados expostos na calçada.,Iluminação Pública,alta,sintetico,9,3
+Um caminhão derramou produto tóxico e moradores estão passando mal.,Coleta,alta,sintetico,46,0
+Aqui no bairro aconteceu o seguinte: um cabo eletrico rompido ta soltando faiscas perto das pessoas.,Cabos danificados,alta,sintetico,39,4
+Quero comunicar à prefeitura: Um poste está pegando fogo e os fios estão expostos.,Iluminação Pública,alta,sintetico,63,3
+Gostaria de solicitar estudo para ajustar o tempo do sinal.,Semáforo,baixa,sintetico,103,0
+Quero comunicar à prefeitura: Um cavalo solto provocou acidente com feridos na avenida.,Animais,alta,sintetico,76,3
+Aqui no bairro aconteceu o seguinte: tem suspeita de maus-tratos a animais em uma residencia.,Animais,media,sintetico,77,4
+Há suspeita de maus-tratos a animais em uma residência.,Animais,media,sintetico,77,0
+Uma árvore ta prestes a cair sobre pedestres.,Árvore,alta,sintetico,6,2
+Aqui no bairro aconteceu o seguinte: fios baixos dificultam a passagem de caminhoes.,Cabos danificados,media,sintetico,124,4
+Um poste caiu e existe fios energizados expostos na calçada.,Iluminação Pública,alta,sintetico,9,1
+Um incêndio em terreno baldio ta ameaçando as residências vizinhas.,Terrenos baldios,alta,sintetico,24,2
+Quero comunicar à prefeitura: Um incêndio em terreno baldio está ameaçando as residências vizinhas.,Terrenos baldios,alta,sintetico,24,3
+Solicito roçagem programada de um lote.,Terrenos baldios,baixa,sintetico,96,0
+Quero comunicar à prefeitura: A iluminação do ponto de ônibus não funciona há dias.,Iluminação Pública,media,sintetico,66,3
+quero varrição regular da rua.,Limpeza,baixa,sintetico,114,2
+Quero comunicar à prefeitura: Um bueiro entupido provoca acúmulo de água após as chuvas.,Drenagem,media,sintetico,22,3
+Gostaria de conhecer o padrão municipal de calçadas.,Passeio,baixa,sintetico,74,0
+Aqui no bairro aconteceu o seguinte: uma placa de pare ta escondida por galhos.,Sinalização vertical,media,sintetico,130,4
+Aqui no bairro aconteceu o seguinte: um cao ta atacando pessoas na rua neste momento.,Animais,alta,sintetico,15,4
+peço organização estética dos cabos antigos.,Cabos danificados,baixa,sintetico,126,1
+Aqui no bairro aconteceu o seguinte: a praca ta com residuos espalhados e presenca de insetos.,Limpeza,media,sintetico,113,4
+Aqui no bairro aconteceu o seguinte: tem um animal abandonado que precisa de atendimento.,Animais,media,sintetico,16,4
+Animais abandonados tao circulando frequentemente no bairro.,Animais,media,sintetico,78,2
+Aqui no bairro aconteceu o seguinte: existem buracos que dificultam a circulacao de veiculos.,Pavimentação,media,sintetico,19,4
+tem suspeita de maus-tratos a animais em uma residência.,Animais,media,sintetico,77,2
+queria informações sobre futuras obras de asfaltamento.,Pavimentação,baixa,sintetico,85,2
+Aqui no bairro aconteceu o seguinte: o lixo ta acumulado tem varios dias e atraindo animais.,Coleta,media,sintetico,1,4
+quero roçagem programada de um lote.,Terrenos baldios,baixa,sintetico,96,2
+Quero comunicar à prefeitura: Sugiro uma campanha educativa contra poluição.,Poluição,baixa,sintetico,108,3
+quero melhorias no acabamento de uma calçada.,Passeio,baixa,sintetico,14,2
+Quero comunicar à prefeitura: Solicito estudo para criar novas vagas de estacionamento.,Trânsito,baixa,sintetico,55,3
+Quero comunicar à prefeitura: Galhos grandes estão impedindo a passagem de ônibus.,Árvore,media,sintetico,59,3
+Aqui no bairro aconteceu o seguinte: uma placa de transito ta ilegivel em um cruzamento.,Sinalização vertical,media,sintetico,131,4
+Quero comunicar à prefeitura: Há um animal abandonado que precisa de atendimento.,Animais,media,sintetico,16,3
+Quero comunicar à prefeitura: Gostaria de solicitar estudo para ajustar o tempo do sinal.,Semáforo,baixa,sintetico,103,3
+queria saber os horários da coleta seletiva.,Coleta,baixa,sintetico,49,2
+Galhos grandes estão bloqueando parte de uma via.,Árvore,media,sintetico,7,1
+Resíduos hospitalares contaminados tao espalhados perto da escola.,Limpeza,alta,sintetico,110,2
+Aqui no bairro aconteceu o seguinte: tem seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,sintetico,45,4
+Aqui no bairro aconteceu o seguinte: galhos grandes tao bloqueando parte de uma rua.,Árvore,media,sintetico,7,4
+Quero comunicar à prefeitura: Gostaria de saber sobre projetos de cabeamento subterrâneo.,Cabos danificados,baixa,sintetico,127,3
+Quero comunicar à prefeitura: Uma fábrica libera fumaça intensa perto das casas.,Poluição,media,sintetico,106,3
+peço roçagem programada de um lote.,Terrenos baldios,baixa,sintetico,96,1
+As raízes tao levantando a calçada e prejudicando pedestres.,Árvore,media,sintetico,60,2
+O lixo está acumulado há vários dias e atraindo animais.,Coleta,media,sintetico,1,0
+Quero comunicar à prefeitura: Um muro de terreno baldio está desabando sobre pedestres.,Terrenos baldios,alta,sintetico,93,3
+Um líquido corrosivo está escorrendo pela calçada e causando queimaduras.,Limpeza,alta,sintetico,111,0
+quero informações sobre poda preventiva.,Árvore,baixa,sintetico,62,2
+Um produto químico vazou e ta causando dificuldades respiratórias.,Poluição,alta,sintetico,30,2
+Quero comunicar à prefeitura: Solicito uma avaliação das vagas de estacionamento da rua.,Trânsito,baixa,sintetico,5,3
+Solicito estudo para criar novas vagas de estacionamento.,Trânsito,baixa,sintetico,55,0
+Quero comunicar à prefeitura: Há material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,sintetico,33,3
+Quero comunicar à prefeitura: Gostaria de plantar novas árvores na praça.,Árvore,baixa,sintetico,61,3
+Um produto químico vazou e está causando dificuldades respiratórias.,Poluição,alta,sintetico,30,0
+Aqui no bairro aconteceu o seguinte: tem descarte irregular de oleo em um corrego.,Poluição,media,sintetico,107,4
+Quero comunicar à prefeitura: Uma árvore está prestes a cair sobre pedestres.,Árvore,alta,sintetico,6,3
+Aqui no bairro aconteceu o seguinte: queria plantar novas arvores na praca.,Árvore,baixa,sintetico,61,4
+Aqui no bairro aconteceu o seguinte: uma fabrica ta emitindo fumaca intensa perto das casas.,Poluição,media,sintetico,31,4
+Quero comunicar à prefeitura: Solicito informações sobre uma campanha de adoção.,Animais,baixa,sintetico,17,3
+quero solicitar novos bancos para uma praça.,Praças,baixa,sintetico,38,1
+Gostaria de saber as datas de vacinação dos animais.,Animais,baixa,sintetico,79,0
+Aqui no bairro aconteceu o seguinte: quero organizacao estetica dos cabos antigos.,Cabos danificados,baixa,sintetico,126,4
+Aqui no bairro aconteceu o seguinte: um incendio em terreno baldio ta ameacando as residencias vizinhas.,Terrenos baldios,alta,sintetico,24,4
+O lixo está acumulado existe vários dias e atraindo animais.,Coleta,media,sintetico,1,1
+Materiais de construção estão bloqueando a passagem.,Passeio,media,sintetico,72,0
+Aqui no bairro aconteceu o seguinte: um terreno abandonado ta acumulando lixo e atraindo ratos.,Terrenos baldios,media,sintetico,25,4
+A enchente invadiu casas e há moradores presos.,Drenagem,alta,sintetico,86,0
+Quero comunicar à prefeitura: Uma placa de trânsito está encoberta e prejudica os motoristas.,Sinalização vertical,media,sintetico,43,3
+Solicito organização estética dos cabos antigos.,Cabos danificados,baixa,sintetico,126,0
+Galhos grandes tao impedindo a passagem de ônibus.,Árvore,media,sintetico,59,2
+Quero comunicar à prefeitura: A pista desabou e veículos estão prestes a cair.,Pavimentação,alta,sintetico,81,3
+Aqui no bairro aconteceu o seguinte: quero informacoes sobre poda preventiva.,Árvore,baixa,sintetico,62,4
+Aqui no bairro aconteceu o seguinte: queria solicitar novos bancos pra uma praca.,Praças,baixa,sintetico,38,4
+Sugiro recapeamento preventivo pra uma rua pouco utilizada.,Pavimentação,baixa,sintetico,84,2
+Quero comunicar à prefeitura: Gostaria de solicitar novas flores para o jardim.,Praças,baixa,sintetico,121,3
+Há um animal abandonado que precisa de atendimento.,Animais,media,sintetico,16,0
+Quero comunicar à prefeitura: Há entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,sintetico,48,3
+queria solicitar novos bancos pra uma praça.,Praças,baixa,sintetico,38,2
+quero uma avaliação das vagas de estacionamento da rua.,Trânsito,baixa,sintetico,5,2
+Uma luminária caiu e atingiu um pedestre.,Iluminação Pública,alta,sintetico,64,0
+Gostaria de solicitar uma poda preventiva na praça.,Árvore,baixa,sintetico,8,0
+Aqui no bairro aconteceu o seguinte: um bueiro entupido provoca acumulo de agua apos as chuvas.,Drenagem,media,sintetico,22,4
+tem seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,sintetico,45,2
+Galhos grandes estão bloqueando parte de uma rua.,Árvore,media,sintetico,7,0
+quero solicitar uma poda preventiva na praça.,Árvore,baixa,sintetico,8,1
+Aqui no bairro aconteceu o seguinte: tem material contaminante espalhado em uma area de circulacao publica.,Limpeza,alta,sintetico,33,4
+Animais abandonados estão circulando frequentemente no bairro.,Animais,media,sintetico,78,0
+O lixo acumulado em uma passagem está atraindo pragas.,Limpeza,media,sintetico,34,0
+peço iluminação decorativa adicional para uma praça.,Iluminação Pública,baixa,sintetico,11,1
+quero limpeza preventiva das caixas de drenagem.,Drenagem,baixa,sintetico,90,2
+queria informações sobre manutenção de terrenos públicos.,Terrenos baldios,baixa,sintetico,97,2
+tem lixo acumulado em uma passagem pública.,Limpeza,media,sintetico,112,2
+A iluminação do ponto de ônibus não funciona existe dias.,Iluminação Pública,media,sintetico,66,1
+Aqui no bairro aconteceu o seguinte: um liquido corrosivo ta escorrendo pela calcada e causando queimaduras.,Limpeza,alta,sintetico,111,4
+Um vazamento de gás ta fazendo moradores desmaiarem.,Poluição,alta,sintetico,104,2
+Quero comunicar à prefeitura: Solicito substituição de uma placa com pintura desgastada.,Sinalização vertical,baixa,sintetico,44,3
+Um semáforo caiu sobre um veículo e deixou feridos.,Semáforo,alta,sintetico,99,0
+Quero comunicar à prefeitura: Gostaria de solicitar recapeamento preventivo da rua.,Pavimentação,baixa,sintetico,20,3
+Aqui no bairro aconteceu o seguinte: o lixo acumulado em uma passagem ta atraindo pragas.,Limpeza,media,sintetico,34,4
+Aqui no bairro aconteceu o seguinte: o lixo da feira ta acumulado tem varios dias.,Coleta,media,sintetico,47,4
+queria informações sobre melhorias futuras na drenagem.,Drenagem,baixa,sintetico,91,2
+Quero comunicar à prefeitura: A rua está alagando rapidamente e a água está entrando nas casas.,Drenagem,alta,sintetico,21,3
+Aqui no bairro aconteceu o seguinte: um poste caiu e tem fios energizados expostos na calcada.,Iluminação Pública,alta,sintetico,9,4
+Aqui no bairro aconteceu o seguinte: cabos eletricos tao provocando choques em pedestres.,Cabos danificados,alta,sintetico,123,4
+Quero comunicar à prefeitura: Um semáforo caiu sobre um veículo e deixou feridos.,Semáforo,alta,sintetico,99,3
+existe um animal abandonado que necessita de atendimento.,Animais,media,sintetico,16,1
+quero saber os horários da coleta seletiva.,Coleta,baixa,sintetico,49,1
+Um ônibus atropelou pessoas e existem feridos na avenida.,Trânsito,alta,sintetico,51,0

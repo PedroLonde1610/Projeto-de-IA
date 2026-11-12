@@ -1,0 +1,31 @@
+﻿id,denuncia,esperado,previsto,acertou,prob_alta,prob_baixa,prob_media
+1,Um vazamento de gas atingiu uma creche e varias criancas apresentam tontura,alta,alta,True,0.8758,0.0086,0.1156
+2,A parede de contencao esta desabando sobre residencias habitadas,alta,alta,True,0.5089,0.099,0.3921
+3,Uma tampa de bueiro se rompeu e um pedestre caiu no poco ficando ferido,alta,alta,True,0.9444,0.0071,0.0484
+4,Um quadro eletrico na praca esta soltando faiscas perto das criancas,alta,media,False,0.1934,0.3138,0.4928
+5,Partes de concreto de um viaduto estao caindo sobre os veiculos em movimento,alta,alta,True,0.6397,0.0283,0.3319
+6,A inundacao bloqueou a unica saida de uma residencia com pessoas dentro,alta,alta,True,0.603,0.0501,0.3469
+7,Um produto quimico vazou na via e moradores apresentam dificuldade para respirar,alta,alta,True,0.671,0.0188,0.3102
+8,Uma estrutura metalica se soltou e esta prestes a atingir os pedestres,alta,alta,True,0.8936,0.0295,0.0769
+9,Uma escavacao provocou o desabamento parcial de uma casa ainda ocupada,alta,alta,True,0.7977,0.0475,0.1548
+10,Um cabo de alta tensao caiu sobre a calcada e uma pessoa recebeu uma descarga eletrica,alta,alta,True,0.9787,0.0086,0.0127
+11,A rampa de acesso ao posto de saude esta danificada e dificulta a passagem de cadeirantes,media,media,True,0.055,0.0581,0.8869
+12,A agua da chuva fica acumulada no cruzamento e atrapalha o transito,media,media,True,0.2778,0.0164,0.7058
+13,Tres luminarias publicas pararam de funcionar e a rua permanece escura durante a noite,media,media,True,0.1325,0.0416,0.8258
+14,Sacos de lixo acumulados estao bloqueando parte da passagem de pedestres,media,media,True,0.0877,0.0308,0.8816
+15,Uma placa de transito danificada dificulta a visualizacao dos motoristas,media,media,True,0.1923,0.0199,0.7879
+16,Um vazamento na rede de agua esta reduzindo a pressao nas residencias,media,alta,False,0.4317,0.2191,0.3492
+17,O semaforo apresenta falhas intermitentes e provoca congestionamentos no cruzamento,media,media,True,0.0942,0.0172,0.8886
+18,Um cachorro abandonado circula pela avenida sem apresentar comportamento agressivo,media,media,True,0.157,0.0491,0.7939
+19,Uma infestacao de insetos esta prejudicando o uso de uma area publica,media,media,True,0.2325,0.0529,0.7145
+20,O pavimento da rua esta irregular e os motoristas precisam reduzir a velocidade,media,media,True,0.2149,0.086,0.6991
+21,Gostaria de solicitar novos bancos para a area de convivencia da praca,baixa,baixa,True,0.0072,0.9407,0.0521
+22,Sugiro instalar placas com informacoes historicas nos pontos turisticos,baixa,baixa,True,0.0096,0.9291,0.0613
+23,Peço a inclusao de mais flores nos jardins publicos do bairro,baixa,baixa,True,0.0119,0.9492,0.0389
+24,Seria interessante modernizar a pintura dos equipamentos da academia ao ar livre,baixa,baixa,True,0.0097,0.9675,0.0228
+25,Quero solicitar um estudo para ampliar as ciclovias nos proximos anos,baixa,baixa,True,0.0246,0.9223,0.053
+26,Sugiro criar uma campanha educativa sobre o descarte correto de residuos,baixa,baixa,True,0.02,0.9579,0.0221
+27,Seria bom organizar um calendario de manutencao preventiva das fontes da praca,baixa,baixa,True,0.0042,0.9417,0.0541
+28,Gostaria de propor a instalacao de lixeiras decorativas no parque municipal,baixa,baixa,True,0.0064,0.9692,0.0244
+29,Peço que avaliem a substituicao futura dos bancos antigos do jardim,baixa,baixa,True,0.0102,0.9523,0.0375
+30,Sugiro melhorar a identidade visual das placas informativas do centro,baixa,baixa,True,0.0193,0.8736,0.1071

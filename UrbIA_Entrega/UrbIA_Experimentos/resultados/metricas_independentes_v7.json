@@ -1,0 +1,29 @@
+{
+  "total": 30,
+  "acuracia": 0.9333333333333333,
+  "macro_f1": 0.9333333333333332,
+  "recall_alta": 0.9,
+  "alta_para_baixa": 0,
+  "classes": [
+    "alta",
+    "media",
+    "baixa"
+  ],
+  "matriz_confusao": [
+    [
+      9,
+      1,
+      0
+    ],
+    [
+      1,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ]
+}

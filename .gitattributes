@@ -1,0 +1,2 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+2026-11-08_156_-_Base_de_Dados.csv filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,46 @@
+﻿texto,assunto,prioridade,origem
+Há resíduos perigosos derramados na rua e pessoas estão passando mal.,Coleta,alta,sintetico
+O lixo está acumulado há vários dias e atraindo animais.,Coleta,media,sintetico
+Solicito a retirada de folhas secas de uma praça.,Coleta,baixa,sintetico
+Um acidente bloqueou a avenida e há pessoas feridas na pista.,Trânsito,alta,sintetico
+Carros estacionados irregularmente dificultam a passagem dos ônibus.,Trânsito,media,sintetico
+Solicito uma avaliação das vagas de estacionamento da rua.,Trânsito,baixa,sintetico
+Uma árvore está prestes a cair sobre pedestres.,Árvore,alta,sintetico
+Galhos grandes estão bloqueando parte de uma rua.,Árvore,media,sintetico
+Gostaria de solicitar uma poda preventiva na praça.,Árvore,baixa,sintetico
+Um poste caiu e há fios energizados expostos na calçada.,Iluminação Pública,alta,sintetico
+Várias lâmpadas estão apagadas em uma rua movimentada.,Iluminação Pública,media,sintetico
+Solicito iluminação decorativa adicional para uma praça.,Iluminação Pública,baixa,sintetico
+A calçada desabou e uma pessoa caiu em um buraco profundo.,Passeio,alta,sintetico
+A calçada está danificada e dificulta a passagem de cadeirantes.,Passeio,media,sintetico
+Solicito melhorias no acabamento de uma calçada.,Passeio,baixa,sintetico
+Um cão está atacando pessoas na rua neste momento.,Animais,alta,sintetico
+Há um animal abandonado que precisa de atendimento.,Animais,media,sintetico
+Solicito informações sobre uma campanha de adoção.,Animais,baixa,sintetico
+Uma cratera se abriu na avenida e veículos estão caindo nela.,Pavimentação,alta,sintetico
+Existem buracos que dificultam a circulação de veículos.,Pavimentação,media,sintetico
+Gostaria de solicitar recapeamento preventivo da rua.,Pavimentação,baixa,sintetico
+A rua está alagando rapidamente e a água está entrando nas casas.,Drenagem,alta,sintetico
+Um bueiro entupido provoca acúmulo de água após as chuvas.,Drenagem,media,sintetico
+Solicito limpeza preventiva das caixas de captação.,Drenagem,baixa,sintetico
+Um incêndio em terreno baldio está ameaçando as residências vizinhas.,Terrenos baldios,alta,sintetico
+Um terreno abandonado está acumulando lixo e atraindo ratos.,Terrenos baldios,media,sintetico
+Solicito a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,sintetico
+O semáforo está apagado em cruzamento movimentado e ocorreram colisões.,Semáforo,alta,sintetico
+O sinal está funcionando de maneira irregular durante o trânsito.,Semáforo,media,sintetico
+Solicito uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,sintetico
+Um produto químico vazou e está causando dificuldades respiratórias.,Poluição,alta,sintetico
+Uma fábrica está emitindo fumaça intensa perto das casas.,Poluição,media,sintetico
+Gostaria de solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,sintetico
+Há material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,sintetico
+O lixo acumulado em uma passagem está atraindo pragas.,Limpeza,media,sintetico
+Solicito varrição de uma rua residencial.,Limpeza,baixa,sintetico
+Um equipamento do parquinho quebrou e uma criança ficou ferida.,Praças,alta,sintetico
+Os brinquedos da praça estão danificados e precisam de reparo.,Praças,media,sintetico
+Gostaria de solicitar novos bancos para uma praça.,Praças,baixa,sintetico
+Um cabo elétrico rompido está soltando faíscas perto das pessoas.,Cabos danificados,alta,sintetico
+Cabos soltos estão pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico
+Solicito organização de cabos antigos em um poste.,Cabos danificados,baixa,sintetico
+Uma placa caiu sobre a pista e está provocando acidentes.,Sinalização vertical,alta,sintetico
+Uma placa de trânsito está encoberta e prejudica os motoristas.,Sinalização vertical,media,sintetico
+Solicito substituição de uma placa com pintura desgastada.,Sinalização vertical,baixa,sintetico

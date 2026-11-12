@@ -1,0 +1,225 @@
+﻿texto,assunto,prioridade,origem
+Há resíduos perigosos derramados na rua e pessoas estão passando mal.,Coleta,alta,base_original
+O lixo está acumulado há vários dias e atraindo animais.,Coleta,media,base_original
+Solicito a retirada de folhas secas de uma praça.,Coleta,baixa,base_original
+Um acidente bloqueou a avenida e há pessoas feridas na pista.,Trânsito,alta,base_original
+Carros estacionados irregularmente dificultam a passagem dos ônibus.,Trânsito,media,base_original
+Solicito uma avaliação das vagas de estacionamento da rua.,Trânsito,baixa,base_original
+Uma árvore está prestes a cair sobre pedestres.,Árvore,alta,base_original
+Galhos grandes estão bloqueando parte de uma rua.,Árvore,media,base_original
+Gostaria de solicitar uma poda preventiva na praça.,Árvore,baixa,base_original
+Um poste caiu e há fios energizados expostos na calçada.,Iluminação Pública,alta,base_original
+Várias lâmpadas estão apagadas em uma rua movimentada.,Iluminação Pública,media,base_original
+Solicito iluminação decorativa adicional para uma praça.,Iluminação Pública,baixa,base_original
+A calçada desabou e uma pessoa caiu em um buraco profundo.,Passeio,alta,base_original
+A calçada está danificada e dificulta a passagem de cadeirantes.,Passeio,media,base_original
+Solicito melhorias no acabamento de uma calçada.,Passeio,baixa,base_original
+Um cão está atacando pessoas na rua neste momento.,Animais,alta,base_original
+Há um animal abandonado que precisa de atendimento.,Animais,media,base_original
+Solicito informações sobre uma campanha de adoção.,Animais,baixa,base_original
+Uma cratera se abriu na avenida e veículos estão caindo nela.,Pavimentação,alta,base_original
+Existem buracos que dificultam a circulação de veículos.,Pavimentação,media,base_original
+Gostaria de solicitar recapeamento preventivo da rua.,Pavimentação,baixa,base_original
+A rua está alagando rapidamente e a água está entrando nas casas.,Drenagem,alta,base_original
+Um bueiro entupido provoca acúmulo de água após as chuvas.,Drenagem,media,base_original
+Solicito limpeza preventiva das caixas de captação.,Drenagem,baixa,base_original
+Um incêndio em terreno baldio está ameaçando as residências vizinhas.,Terrenos baldios,alta,base_original
+Um terreno abandonado está acumulando lixo e atraindo ratos.,Terrenos baldios,media,base_original
+Solicito a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,base_original
+O semáforo está apagado em cruzamento movimentado e ocorreram colisões.,Semáforo,alta,base_original
+O sinal está funcionando de maneira irregular durante o trânsito.,Semáforo,media,base_original
+Solicito uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,base_original
+Um produto químico vazou e está causando dificuldades respiratórias.,Poluição,alta,base_original
+Uma fábrica está emitindo fumaça intensa perto das casas.,Poluição,media,base_original
+Gostaria de solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,base_original
+Há material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,base_original
+O lixo acumulado em uma passagem está atraindo pragas.,Limpeza,media,base_original
+Solicito varrição de uma rua residencial.,Limpeza,baixa,base_original
+Um equipamento do parquinho quebrou e uma criança ficou ferida.,Praças,alta,base_original
+Os brinquedos da praça estão danificados e precisam de reparo.,Praças,media,base_original
+Gostaria de solicitar novos bancos para uma praça.,Praças,baixa,base_original
+Um cabo elétrico rompido está soltando faíscas perto das pessoas.,Cabos danificados,alta,base_original
+Cabos soltos estão pendurados sobre uma via movimentada.,Cabos danificados,media,base_original
+Solicito organização de cabos antigos em um poste.,Cabos danificados,baixa,base_original
+Uma placa caiu sobre a pista e está provocando acidentes.,Sinalização vertical,alta,base_original
+Uma placa de trânsito está encoberta e prejudica os motoristas.,Sinalização vertical,media,base_original
+Solicito substituição de uma placa com pintura desgastada.,Sinalização vertical,baixa,base_original
+Há seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,base_original
+Um caminhão derramou produto tóxico e moradores estão passando mal.,Coleta,alta,base_original
+O lixo da feira está acumulado há vários dias.,Coleta,media,base_original
+Há entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,base_original
+Gostaria de saber os horários da coleta seletiva.,Coleta,baixa,base_original
+Peço uma lixeira adicional para o parque.,Coleta,baixa,base_original
+Um ônibus atropelou pessoas e existem feridos na avenida.,Trânsito,alta,base_original
+Um caminhão tombou e está vazando combustível na pista.,Trânsito,alta,base_original
+Carros estacionados em fila dupla atrapalham o trânsito.,Trânsito,media,base_original
+Motoristas estão desrespeitando frequentemente a velocidade da via.,Trânsito,media,base_original
+Solicito estudo para criar novas vagas de estacionamento.,Trânsito,baixa,base_original
+Gostaria de sugerir mudança no sentido de uma rua tranquila.,Trânsito,baixa,base_original
+Uma árvore caiu sobre uma casa e há pessoas presas.,Árvore,alta,base_original
+O tronco está rachando e pode atingir crianças na calçada.,Árvore,alta,base_original
+Galhos grandes estão impedindo a passagem de ônibus.,Árvore,media,base_original
+As raízes estão levantando a calçada e prejudicando pedestres.,Árvore,media,base_original
+Gostaria de plantar novas árvores na praça.,Árvore,baixa,base_original
+Solicito informações sobre poda preventiva.,Árvore,baixa,base_original
+Um poste está pegando fogo e os fios estão expostos.,Iluminação Pública,alta,base_original
+Uma luminária caiu e atingiu um pedestre.,Iluminação Pública,alta,base_original
+A avenida está com vários postes apagados.,Iluminação Pública,media,base_original
+A iluminação do ponto de ônibus não funciona há dias.,Iluminação Pública,media,base_original
+Sugiro instalar iluminação decorativa no jardim.,Iluminação Pública,baixa,base_original
+Gostaria de solicitar modernização das luminárias antigas.,Iluminação Pública,baixa,base_original
+Uma calçada desabou e uma pessoa caiu no buraco.,Passeio,alta,base_original
+Há uma estrutura metálica exposta ferindo pedestres.,Passeio,alta,base_original
+A calçada quebrada obriga cadeirantes a usar a rua.,Passeio,media,base_original
+Materiais de construção estão bloqueando a passagem.,Passeio,media,base_original
+Solicito melhoria estética do piso da praça.,Passeio,baixa,base_original
+Gostaria de conhecer o padrão municipal de calçadas.,Passeio,baixa,base_original
+Um cachorro está atacando crianças neste momento.,Animais,alta,base_original
+Um cavalo solto provocou acidente com feridos na avenida.,Animais,alta,base_original
+Há suspeita de maus-tratos a animais em uma residência.,Animais,media,base_original
+Animais abandonados estão circulando frequentemente no bairro.,Animais,media,base_original
+Gostaria de saber as datas de vacinação dos animais.,Animais,baixa,base_original
+Uma cratera se abriu e um motociclista caiu dentro dela.,Pavimentação,alta,base_original
+A pista desabou e veículos estão prestes a cair.,Pavimentação,alta,base_original
+Buracos grandes dificultam o trânsito na avenida.,Pavimentação,media,base_original
+A rua apresenta muitos trechos de asfalto deteriorado.,Pavimentação,media,base_original
+Sugiro recapeamento preventivo para uma rua pouco utilizada.,Pavimentação,baixa,base_original
+Gostaria de informações sobre futuras obras de asfaltamento.,Pavimentação,baixa,base_original
+A enchente invadiu casas e há moradores presos.,Drenagem,alta,base_original
+A enxurrada arrastou uma pessoa perto do bueiro.,Drenagem,alta,base_original
+Um bueiro entupido causa alagamentos frequentes.,Drenagem,media,base_original
+A água da chuva fica acumulada na entrada do comércio.,Drenagem,media,base_original
+Solicito limpeza preventiva das caixas de drenagem.,Drenagem,baixa,base_original
+Gostaria de informações sobre melhorias futuras na drenagem.,Drenagem,baixa,base_original
+Um incêndio em terreno abandonado está atingindo residências.,Terrenos baldios,alta,base_original
+Um muro de terreno baldio está desabando sobre pedestres.,Terrenos baldios,alta,base_original
+Um lote abandonado acumula lixo e muitos ratos.,Terrenos baldios,media,base_original
+O mato alto de um terreno está prejudicando a visibilidade da rua.,Terrenos baldios,media,base_original
+Solicito roçagem programada de um lote.,Terrenos baldios,baixa,base_original
+Gostaria de informações sobre manutenção de terrenos públicos.,Terrenos baldios,baixa,base_original
+Os sinais abriram verde nas duas direções e houve colisões.,Semáforo,alta,base_original
+Um semáforo caiu sobre um veículo e deixou feridos.,Semáforo,alta,base_original
+O semáforo está funcionando de forma intermitente.,Semáforo,media,base_original
+O tempo de travessia para pedestres é muito curto.,Semáforo,media,base_original
+Sugiro instalar contador regressivo no semáforo.,Semáforo,baixa,base_original
+Gostaria de solicitar estudo para ajustar o tempo do sinal.,Semáforo,baixa,base_original
+Um vazamento de gás está fazendo moradores desmaiarem.,Poluição,alta,base_original
+Uma substância química foi derramada e pessoas estão intoxicadas.,Poluição,alta,base_original
+Uma fábrica libera fumaça intensa perto das casas.,Poluição,media,base_original
+Há descarte irregular de óleo em um córrego.,Poluição,media,base_original
+Sugiro uma campanha educativa contra poluição.,Poluição,baixa,base_original
+Gostaria de solicitar medição preventiva de ruídos.,Poluição,baixa,base_original
+Resíduos hospitalares contaminados estão espalhados perto da escola.,Limpeza,alta,base_original
+Um líquido corrosivo está escorrendo pela calçada e causando queimaduras.,Limpeza,alta,base_original
+Há lixo acumulado em uma passagem pública.,Limpeza,media,base_original
+A praça está com resíduos espalhados e presença de insetos.,Limpeza,media,base_original
+Solicito varrição regular da rua.,Limpeza,baixa,base_original
+Gostaria de sugerir um mutirão de limpeza comunitária.,Limpeza,baixa,base_original
+Um brinquedo do parquinho quebrou e deixou uma criança ferida.,Praças,alta,base_original
+Uma estrutura metálica caiu sobre pessoas na praça.,Praças,alta,base_original
+Os equipamentos da praça estão danificados.,Praças,media,base_original
+O piso do parque apresenta irregularidades que dificultam a circulação.,Praças,media,base_original
+Sugiro instalar mais bancos na praça.,Praças,baixa,base_original
+Gostaria de solicitar novas flores para o jardim.,Praças,baixa,base_original
+Um fio energizado caiu no chão e está soltando faíscas.,Cabos danificados,alta,base_original
+Cabos elétricos estão provocando choques em pedestres.,Cabos danificados,alta,base_original
+Fios baixos dificultam a passagem de caminhões.,Cabos danificados,media,base_original
+Existem cabos soltos pendurados sobre uma rua movimentada.,Cabos danificados,media,base_original
+Solicito organização estética dos cabos antigos.,Cabos danificados,baixa,base_original
+Gostaria de saber sobre projetos de cabeamento subterrâneo.,Cabos danificados,baixa,base_original
+Uma placa pesada caiu sobre um motociclista.,Sinalização vertical,alta,base_original
+Um suporte de sinalização está desabando sobre os veículos.,Sinalização vertical,alta,base_original
+Uma placa de pare está escondida por galhos.,Sinalização vertical,media,base_original
+Uma placa de trânsito está ilegível em um cruzamento.,Sinalização vertical,media,base_original
+Sugiro instalar placas informativas em uma praça.,Sinalização vertical,baixa,base_original
+Gostaria de melhorar o desenho das placas turísticas.,Sinalização vertical,baixa,base_original
+Transformador de energia na rua começou a pegar fogo e tá estourando fagulhas em cima do telhado de madeira da casa,Iluminação e instalações elétricas,alta,sintetico_v8
+"Asfalto cedeu derrepente e abriu uma fenda enorme com agua escorrendo por baixo, quase engoliu uma moto que passava","Drenagem, enchentes e pavimentação",alta,sintetico_v8
+Parte da marquise de concreto do centro comercial desabou na calçada e tem pedaços pendurados por ferragem exposta,Obras públicas e construções abandonadas,alta,sintetico_v8
+"Vazamento forte de cloro gasoso vindo da estação de tratamento, o ar ta insuportavel e os vizinhos tao passando mal",Poluição ambiental,alta,sintetico_v8
+O portão de ferro do parque infantil descolou da dobradiça e caiu em cima de uma criança na entrada,Áreas de lazer e espaços públicos,alta,sintetico_v8
+Barreira de terra deslizou sobre a pista da avenida apos a chuva e tá bloqueando as duas faixas com risco de vir mais,Erosão de encostas e estruturas de contenção,alta,sintetico_v8
+Cabo de aço de sustentação da ponte pênsil de pedestres rompeu e a estrutura tá muito inclinada,Pontes e passarelas,alta,sintetico_v8
+Enxurrada invadiu o terminal de ônibus e a correnteza ta arrastando as pessoas que tentam desembarcar,"Drenagem, enchentes e pavimentação",alta,sintetico_v8
+Câmera de inspeção de esgoto estourou e tá jorrando dejetos com alta pressão direto pra dentro dos comercios,Vazamentos de esgoto,alta,sintetico_v8
+Trilho da plataforma de acessibilidade do viaduto soltou do suporte e a cadeira de rodas quase despencou,Elevadores públicos e equipamentos de acessibilidade,alta,sintetico_v8
+Braço mecânico de iluminação do estadio publico despencou sobre a arquibancada durante o treino,Iluminação e instalações elétricas,alta,sintetico_v8
+Caminhão bateu na sustentação da passarela metálica e entortou os pilares centrais,Pontes e passarelas,alta,sintetico_v8
+Manhole de alta voltagem subterrânea tá saindo fumaça preta densa e dando estouros altos na calçada,Iluminação e instalações elétricas,alta,sintetico_v8
+Muro lateral do cemiterio municipal ruiu pro lado da rua e os escombros acertaram carros estacionados,Obras públicas e construções abandonadas,alta,sintetico_v8
+Tubulação de alimentador de agua pressurizada rompeu e abriu um jorro que destruiu a calçada e o muro da escola,Rompimento de adutoras e redes de abastecimento,alta,sintetico_v8
+Teto do abrigo do ponto de ônibus de concreto ruiu de vez e caiu na calçada atingindo quem esperava,Escadas rolantes e equipamentos públicos,alta,sintetico_v8
+Vazamento de amônia na fabrica abandonada ao lado do bairro ta deixando os moradores sem conseguir respirar,Poluição ambiental,alta,sintetico_v8
+Placa gigante de outdoor publico soltou a lona e a armação de ferro ta pendurada batendo na fiação,Sinalização e infraestrutura cicloviária,alta,sintetico_v8
+Degree da escada rolante da estação central quebrou ao meio formando um buraco com o mecanismo girando,Escadas rolantes e equipamentos públicos,alta,sintetico_v8
+Talude da encosta abaixo das casas tá deslizando a cada minuto e já atingiu o alicerce da primeira residencia,Erosão de encostas e estruturas de contenção,alta,sintetico_v8
+Grade de ferro de escoamento da galeria pluvial quebrou e ficou com pontas cortantes pra cima na ciclofaixa,"Drenagem, enchentes e pavimentação",alta,sintetico_v8
+Cabos de energia de alta tensão caíram dentro do canal de água onde as crianças costumam brincar,Iluminação e instalações elétricas,alta,sintetico_v8
+Pilar de concreto da quadra de esportes comunitária rachou de fora a fora e a cobertura tá cedendo,Áreas de lazer e espaços públicos,alta,sintetico_v8
+Árvore de grande porte tombou sobre dois carros em movimento na rua principal travando tudo,Áreas de lazer e espaços públicos,alta,sintetico_v8
+Vazamento de combustível em posto desativado da prefeitura tá escorrendo pra sarjeta com risco de explosão,Poluição ambiental,alta,sintetico_v8
+Elevador do mirante público despencou do segundo para o primeiro andar travando no freio de emergência,Elevadores públicos e equipamentos de acessibilidade,alta,sintetico_v8
+Tampão de concreto de galeria profunda quebrou e deixou um pocos sem fundo no meio do passeio da praça,"Drenagem, enchentes e pavimentação",alta,sintetico_v8
+Estrutura do palco da arena de eventos do município cedeu durante a montagem e caiu sobre os trabalhadores,Obras públicas e construções abandonadas,alta,sintetico_v8
+Obras da prefeitura atingiram encanamento de gás natural e tá jorrando gás com ruído forte de vazamento,Obras públicas e construções abandonadas,alta,sintetico_v8
+Passarela de madeira do parque ecológico podreceu e cedeu com pedestre caindo de cinco metros na rocha,Pontes e passarelas,alta,sintetico_v8
+Vazamento constante na caixa d'água da praça tá criando uma poça grande na calçada e criando limo,Rompimento de adutoras e redes de abastecimento,media,sintetico_v8
+Poste de iluminação tá com a tampa de inspeção aberta deixando os fios expostos dentro do nicho,Iluminação e instalações elétricas,media,sintetico_v8
+Asfalto tá formando ondulações profundas perto do ponto de ônibus fazendo o coletivo balançar muito,"Drenagem, enchentes e pavimentação",media,sintetico_v8
+Esgoto da rede publica tá voltando pela ralo do banheiro da associação de moradores,Vazamentos de esgoto,media,sintetico_v8
+Placa de identificação de bairro tá torta e virada para o lado errado confundindo quem passa,Sinalização e infraestrutura cicloviária,media,sintetico_v8
+Rampa de acesso ao posto de saúde está com o piso antiderrapante completamente desgastado e liso,Elevadores públicos e equipamentos de acessibilidade,media,sintetico_v8
+Grelha da boca de lobo afundou cerca de dez centímetros em relação ao nível do asfalto,"Drenagem, enchentes e pavimentação",media,sintetico_v8
+Muro da escola municipal apresenta rachaduras superficiais na pintura ao longo de toda a extensão,Obras públicas e construções abandonadas,media,sintetico_v8
+Elevador da estação de metrô tá com o botão do terceiro andar quebrado e travando direto,Elevadores públicos e equipamentos de acessibilidade,media,sintetico_v8
+Mato alto tomou conta do canteiro central e tá cobrindo parcialmente as placas baixas de trânsito,Áreas de lazer e espaços públicos,media,sintetico_v8
+Mancha de óleo grande vazou de algum caminhão e deixou o asfalto escorregadio no cruzamento,Poluição ambiental,media,sintetico_v8
+Semáforo da rua lateral tá piscando no amarelo intermitente desde hoje cedo em todas as direções,Sinalização e infraestrutura cicloviária,media,sintetico_v8
+Escada de madeira da passarela do parque está com dois degraus soltos que balançam ao pisar,Pontes e passarelas,media,sintetico_v8
+Canal de água pluvial tá com entulho jogado por moradores acumulando água parada e mosquitos,"Drenagem, enchentes e pavimentação",media,sintetico_v8
+Luminária do poste do parque ficou pendurada apenas pelo fio elétrico após rajada de vento,Iluminação e instalações elétricas,media,sintetico_v8
+Balanço do parquinho infantil tá com uma das correntes rompidas e pendurada inutilizada,Áreas de lazer e espaços públicos,media,sintetico_v8
+Ciclofaixa tá com o asfalto cheio de rachaduras superficiais que atrapalham o deslocamento dos ciclistas,Sinalização e infraestrutura cicloviária,media,sintetico_v8
+Caixa de esgoto sem tampa no canteiro central mas longe da área onde as pessoas caminham,Vazamentos de esgoto,media,sintetico_v8
+Fechamento de tapume de obra pública se soltou com o vento e tá invadindo um pedaço da pista,Obras públicas e construções abandonadas,media,sintetico_v8
+Sensor de presença da escada rolante do terminal tá falhando e ela fica parando sem ter ninguém,Escadas rolantes e equipamentos públicos,media,sintetico_v8
+Árvore de médio porte tá com raízes estufando o piso de pedra da calçada e fazendo o pavimento levantar,Áreas de lazer e espaços públicos,media,sintetico_v8
+Hidrante público na esquina tá pingando sem parar e molhando a calçada,Rompimento de adutoras e redes de abastecimento,media,sintetico_v8
+Corrimão de aço da rampa de acesso ao ginásio tá com ponto de ferrugem e soltando lascas metálicas,Elevadores públicos e equipamentos de acessibilidade,media,sintetico_v8
+Pequeno abatimento no acostamento da estrada rural após chuva forte mas sem atingir a pista,Erosão de encostas e estruturas de contenção,media,sintetico_v8
+Pintura da sinalização de vaga de idoso tá apagada no estacionamento do parque público,Sinalização e infraestrutura cicloviária,media,sintetico_v8
+Tubulação de águas pluviais tá com junta desencaixada pingando água sobre a garagem do prédio vizinho,"Drenagem, enchentes e pavimentação",media,sintetico_v8
+Ponto de ônibus tá com as telhas de metal soltas fazendo barulho forte quando venta,Escadas rolantes e equipamentos públicos,media,sintetico_v8
+Descarte ilegal de entulho de construção e restos de móveis na margem do córrego,Poluição ambiental,media,sintetico_v8
+Poste metálico de iluminação da praça tá com marcas profundas de ferrugem na base,Iluminação e instalações elétricas,media,sintetico_v8
+Passarela sobre o canal tá com a iluminação noturna inteira queimada deixando a travessia no escuro,Pontes e passarelas,media,sintetico_v8
+Gostaria de solicitar o agendamento da poda de formação nos arbustos do canteiro da praça para o próximo mês,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Sugiro a instalação de um bicicletário público perto da biblioteca municipal para incentivar o transporte ativo,Sinalização e infraestrutura cicloviária,baixa,sintetico_v8
+Qual é o procedimento oficial para solicitar a alteração do sentido de circulação da minha rua?,Sinalização e infraestrutura cicloviária,baixa,sintetico_v8
+Solicito a avaliação da prefeitura para colocar um coletor de óleo de cozinha usado no ecoponto do bairro,Poluição ambiental,baixa,sintetico_v8
+Gostaria de saber a data prevista para o início das obras de cobertura da quadra comunitária,Obras públicas e construções abandonadas,baixa,sintetico_v8
+Moradores sugerem a pintura de uma faixa de pedestres temática na entrada do parque infantil,Sinalização e infraestrutura cicloviária,baixa,sintetico_v8
+Poderiam incluir a rua dos cravos no cronograma de lavagem periódica de vias públicas?,"Drenagem, enchentes e pavimentação",baixa,sintetico_v8
+Solicito informações de como funciona o programa de adoção de praças por empresas locais,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Sugiro a substituição das lâmpadas antigas do viaduto por modelos de iluminação de LED mais econômicos,Iluminação e instalações elétricas,baixa,sintetico_v8
+Gostaria de pedir o plantio de árvores frutíferas na área verde do final da rua,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Como faço para solicitar a vistoria preventiva da tubulação de água antes do recapeamento da rua?,Rompimento de adutoras e redes de abastecimento,baixa,sintetico_v8
+Seria interessante colocar bebedouros de água filtrada ao longo da pista de caminhada do parque,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Pedimos a instalação de totens informativos com horários de ônibus no terminal de passageiros,Escadas rolantes e equipamentos públicos,baixa,sintetico_v8
+Gostaria de enviar uma elogio para a equipe que realizou o reparo da iluminação da praça ontem,Iluminação e instalações elétricas,baixa,sintetico_v8
+Qual a orientação da prefeitura para o descarte correto de restos de poda de jardim residencial?,Poluição ambiental,baixa,sintetico_v8
+Solicitamos a repintura das marcações do piso da quadra poliesportiva do bairro para o campeonato comunitário,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Sugiro colocar uma rampa com inclinação mais suave na entrada do parque em uma obra futura,Elevadores públicos e equipamentos de acessibilidade,baixa,sintetico_v8
+Gostaria de solicitar um estudo de engenharia para avaliar a colocação de semáforo para pedestres na av central,Sinalização e infraestrutura cicloviária,baixa,sintetico_v8
+Queria saber se a prefeitura tem projeto para transformar o terreno baldio da esquina em uma praça,Obras públicas e construções abandonadas,baixa,sintetico_v8
+Solicito a aplicação preventiva de verniz de proteção anti-pixação nos monumentos da praça principal,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Poderiam disponibilizar o mapa atualizado da rede de drenagem urbana do município no site oficial?,"Drenagem, enchentes e pavimentação",baixa,sintetico_v8
+Sugiro instalar lixeiras específicas para dejetos de animais de estimação nas calçadas do parque,Poluição ambiental,baixa,sintetico_v8
+Como faço para cadastrar um grupo de voluntários para a limpeza comunitária do córrego no fim de semana?,Poluição ambiental,baixa,sintetico_v8
+Solicito a troca das placas com os nomes históricos das pontes centrais que estão desbotadas pelo sol,Pontes e passarelas,baixa,sintetico_v8
+Gostaria de saber se há previsão de ampliação do horário de funcionamento dos elevadores públicos do centro,Elevadores públicos e equipamentos de acessibilidade,baixa,sintetico_v8
+Sugiro colocar frases motivacionais e placas de orientação de distância na pista de caminhada,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Solicitamos a inspeção de rotina programada na estrutura da cobertura do mercado público municipal,Obras públicas e construções abandonadas,baixa,sintetico_v8
+Poderiam instalar um painel com a história do bairro perto da antiga estação ferroviária?,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Gostaria de solicitar o cadastro da minha rua no plano de arborização urbana da prefeitura para o ano que vem,Áreas de lazer e espaços públicos,baixa,sintetico_v8
+Qual o canal adequado para enviar sugestões de melhoria no aplicativo de transporte da cidade?,Escadas rolantes e equipamentos públicos,baixa,sintetico_v8

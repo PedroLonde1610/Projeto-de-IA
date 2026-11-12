@@ -1,0 +1,135 @@
+﻿texto,assunto,prioridade,origem
+Há resíduos perigosos derramados na rua e pessoas estão passando mal.,Coleta,alta,sintetico
+O lixo está acumulado há vários dias e atraindo animais.,Coleta,media,sintetico
+Solicito a retirada de folhas secas de uma praça.,Coleta,baixa,sintetico
+Um acidente bloqueou a avenida e há pessoas feridas na pista.,Trânsito,alta,sintetico
+Carros estacionados irregularmente dificultam a passagem dos ônibus.,Trânsito,media,sintetico
+Solicito uma avaliação das vagas de estacionamento da rua.,Trânsito,baixa,sintetico
+Uma árvore está prestes a cair sobre pedestres.,Árvore,alta,sintetico
+Galhos grandes estão bloqueando parte de uma rua.,Árvore,media,sintetico
+Gostaria de solicitar uma poda preventiva na praça.,Árvore,baixa,sintetico
+Um poste caiu e há fios energizados expostos na calçada.,Iluminação Pública,alta,sintetico
+Várias lâmpadas estão apagadas em uma rua movimentada.,Iluminação Pública,media,sintetico
+Solicito iluminação decorativa adicional para uma praça.,Iluminação Pública,baixa,sintetico
+A calçada desabou e uma pessoa caiu em um buraco profundo.,Passeio,alta,sintetico
+A calçada está danificada e dificulta a passagem de cadeirantes.,Passeio,media,sintetico
+Solicito melhorias no acabamento de uma calçada.,Passeio,baixa,sintetico
+Um cão está atacando pessoas na rua neste momento.,Animais,alta,sintetico
+Há um animal abandonado que precisa de atendimento.,Animais,media,sintetico
+Solicito informações sobre uma campanha de adoção.,Animais,baixa,sintetico
+Uma cratera se abriu na avenida e veículos estão caindo nela.,Pavimentação,alta,sintetico
+Existem buracos que dificultam a circulação de veículos.,Pavimentação,media,sintetico
+Gostaria de solicitar recapeamento preventivo da rua.,Pavimentação,baixa,sintetico
+A rua está alagando rapidamente e a água está entrando nas casas.,Drenagem,alta,sintetico
+Um bueiro entupido provoca acúmulo de água após as chuvas.,Drenagem,media,sintetico
+Solicito limpeza preventiva das caixas de captação.,Drenagem,baixa,sintetico
+Um incêndio em terreno baldio está ameaçando as residências vizinhas.,Terrenos baldios,alta,sintetico
+Um terreno abandonado está acumulando lixo e atraindo ratos.,Terrenos baldios,media,sintetico
+Solicito a roçagem de um terreno com vegetação alta.,Terrenos baldios,baixa,sintetico
+O semáforo está apagado em cruzamento movimentado e ocorreram colisões.,Semáforo,alta,sintetico
+O sinal está funcionando de maneira irregular durante o trânsito.,Semáforo,media,sintetico
+Solicito uma avaliação do tempo de abertura do semáforo.,Semáforo,baixa,sintetico
+Um produto químico vazou e está causando dificuldades respiratórias.,Poluição,alta,sintetico
+Uma fábrica está emitindo fumaça intensa perto das casas.,Poluição,media,sintetico
+Gostaria de solicitar uma avaliação dos níveis de ruído.,Poluição,baixa,sintetico
+Há material contaminante espalhado em uma área de circulação pública.,Limpeza,alta,sintetico
+O lixo acumulado em uma passagem está atraindo pragas.,Limpeza,media,sintetico
+Solicito varrição de uma rua residencial.,Limpeza,baixa,sintetico
+Um equipamento do parquinho quebrou e uma criança ficou ferida.,Praças,alta,sintetico
+Os brinquedos da praça estão danificados e precisam de reparo.,Praças,media,sintetico
+Gostaria de solicitar novos bancos para uma praça.,Praças,baixa,sintetico
+Um cabo elétrico rompido está soltando faíscas perto das pessoas.,Cabos danificados,alta,sintetico
+Cabos soltos estão pendurados sobre uma via movimentada.,Cabos danificados,media,sintetico
+Solicito organização de cabos antigos em um poste.,Cabos danificados,baixa,sintetico
+Uma placa caiu sobre a pista e está provocando acidentes.,Sinalização vertical,alta,sintetico
+Uma placa de trânsito está encoberta e prejudica os motoristas.,Sinalização vertical,media,sintetico
+Solicito substituição de uma placa com pintura desgastada.,Sinalização vertical,baixa,sintetico
+Há seringas usadas espalhadas na entrada de uma creche.,Coleta,alta,sintetico
+Um caminhão derramou produto tóxico e moradores estão passando mal.,Coleta,alta,sintetico
+O lixo da feira está acumulado há vários dias.,Coleta,media,sintetico
+Há entulho bloqueando parcialmente a passagem dos carros.,Coleta,media,sintetico
+Gostaria de saber os horários da coleta seletiva.,Coleta,baixa,sintetico
+Peço uma lixeira adicional para o parque.,Coleta,baixa,sintetico
+Um ônibus atropelou pessoas e existem feridos na avenida.,Trânsito,alta,sintetico
+Um caminhão tombou e está vazando combustível na pista.,Trânsito,alta,sintetico
+Carros estacionados em fila dupla atrapalham o trânsito.,Trânsito,media,sintetico
+Motoristas estão desrespeitando frequentemente a velocidade da via.,Trânsito,media,sintetico
+Solicito estudo para criar novas vagas de estacionamento.,Trânsito,baixa,sintetico
+Gostaria de sugerir mudança no sentido de uma rua tranquila.,Trânsito,baixa,sintetico
+Uma árvore caiu sobre uma casa e há pessoas presas.,Árvore,alta,sintetico
+O tronco está rachando e pode atingir crianças na calçada.,Árvore,alta,sintetico
+Galhos grandes estão impedindo a passagem de ônibus.,Árvore,media,sintetico
+As raízes estão levantando a calçada e prejudicando pedestres.,Árvore,media,sintetico
+Gostaria de plantar novas árvores na praça.,Árvore,baixa,sintetico
+Solicito informações sobre poda preventiva.,Árvore,baixa,sintetico
+Um poste está pegando fogo e os fios estão expostos.,Iluminação Pública,alta,sintetico
+Uma luminária caiu e atingiu um pedestre.,Iluminação Pública,alta,sintetico
+A avenida está com vários postes apagados.,Iluminação Pública,media,sintetico
+A iluminação do ponto de ônibus não funciona há dias.,Iluminação Pública,media,sintetico
+Sugiro instalar iluminação decorativa no jardim.,Iluminação Pública,baixa,sintetico
+Gostaria de solicitar modernização das luminárias antigas.,Iluminação Pública,baixa,sintetico
+Uma calçada desabou e uma pessoa caiu no buraco.,Passeio,alta,sintetico
+Há uma estrutura metálica exposta ferindo pedestres.,Passeio,alta,sintetico
+A calçada quebrada obriga cadeirantes a usar a rua.,Passeio,media,sintetico
+Materiais de construção estão bloqueando a passagem.,Passeio,media,sintetico
+Solicito melhoria estética do piso da praça.,Passeio,baixa,sintetico
+Gostaria de conhecer o padrão municipal de calçadas.,Passeio,baixa,sintetico
+Um cachorro está atacando crianças neste momento.,Animais,alta,sintetico
+Um cavalo solto provocou acidente com feridos na avenida.,Animais,alta,sintetico
+Há suspeita de maus-tratos a animais em uma residência.,Animais,media,sintetico
+Animais abandonados estão circulando frequentemente no bairro.,Animais,media,sintetico
+Gostaria de saber as datas de vacinação dos animais.,Animais,baixa,sintetico
+Uma cratera se abriu e um motociclista caiu dentro dela.,Pavimentação,alta,sintetico
+A pista desabou e veículos estão prestes a cair.,Pavimentação,alta,sintetico
+Buracos grandes dificultam o trânsito na avenida.,Pavimentação,media,sintetico
+A rua apresenta muitos trechos de asfalto deteriorado.,Pavimentação,media,sintetico
+Sugiro recapeamento preventivo para uma rua pouco utilizada.,Pavimentação,baixa,sintetico
+Gostaria de informações sobre futuras obras de asfaltamento.,Pavimentação,baixa,sintetico
+A enchente invadiu casas e há moradores presos.,Drenagem,alta,sintetico
+A enxurrada arrastou uma pessoa perto do bueiro.,Drenagem,alta,sintetico
+Um bueiro entupido causa alagamentos frequentes.,Drenagem,media,sintetico
+A água da chuva fica acumulada na entrada do comércio.,Drenagem,media,sintetico
+Solicito limpeza preventiva das caixas de drenagem.,Drenagem,baixa,sintetico
+Gostaria de informações sobre melhorias futuras na drenagem.,Drenagem,baixa,sintetico
+Um incêndio em terreno abandonado está atingindo residências.,Terrenos baldios,alta,sintetico
+Um muro de terreno baldio está desabando sobre pedestres.,Terrenos baldios,alta,sintetico
+Um lote abandonado acumula lixo e muitos ratos.,Terrenos baldios,media,sintetico
+O mato alto de um terreno está prejudicando a visibilidade da rua.,Terrenos baldios,media,sintetico
+Solicito roçagem programada de um lote.,Terrenos baldios,baixa,sintetico
+Gostaria de informações sobre manutenção de terrenos públicos.,Terrenos baldios,baixa,sintetico
+Os sinais abriram verde nas duas direções e houve colisões.,Semáforo,alta,sintetico
+Um semáforo caiu sobre um veículo e deixou feridos.,Semáforo,alta,sintetico
+O semáforo está funcionando de forma intermitente.,Semáforo,media,sintetico
+O tempo de travessia para pedestres é muito curto.,Semáforo,media,sintetico
+Sugiro instalar contador regressivo no semáforo.,Semáforo,baixa,sintetico
+Gostaria de solicitar estudo para ajustar o tempo do sinal.,Semáforo,baixa,sintetico
+Um vazamento de gás está fazendo moradores desmaiarem.,Poluição,alta,sintetico
+Uma substância química foi derramada e pessoas estão intoxicadas.,Poluição,alta,sintetico
+Uma fábrica libera fumaça intensa perto das casas.,Poluição,media,sintetico
+Há descarte irregular de óleo em um córrego.,Poluição,media,sintetico
+Sugiro uma campanha educativa contra poluição.,Poluição,baixa,sintetico
+Gostaria de solicitar medição preventiva de ruídos.,Poluição,baixa,sintetico
+Resíduos hospitalares contaminados estão espalhados perto da escola.,Limpeza,alta,sintetico
+Um líquido corrosivo está escorrendo pela calçada e causando queimaduras.,Limpeza,alta,sintetico
+Há lixo acumulado em uma passagem pública.,Limpeza,media,sintetico
+A praça está com resíduos espalhados e presença de insetos.,Limpeza,media,sintetico
+Solicito varrição regular da rua.,Limpeza,baixa,sintetico
+Gostaria de sugerir um mutirão de limpeza comunitária.,Limpeza,baixa,sintetico
+Um brinquedo do parquinho quebrou e deixou uma criança ferida.,Praças,alta,sintetico
+Uma estrutura metálica caiu sobre pessoas na praça.,Praças,alta,sintetico
+Os equipamentos da praça estão danificados.,Praças,media,sintetico
+O piso do parque apresenta irregularidades que dificultam a circulação.,Praças,media,sintetico
+Sugiro instalar mais bancos na praça.,Praças,baixa,sintetico
+Gostaria de solicitar novas flores para o jardim.,Praças,baixa,sintetico
+Um fio energizado caiu no chão e está soltando faíscas.,Cabos danificados,alta,sintetico
+Cabos elétricos estão provocando choques em pedestres.,Cabos danificados,alta,sintetico
+Fios baixos dificultam a passagem de caminhões.,Cabos danificados,media,sintetico
+Existem cabos soltos pendurados sobre uma rua movimentada.,Cabos danificados,media,sintetico
+Solicito organização estética dos cabos antigos.,Cabos danificados,baixa,sintetico
+Gostaria de saber sobre projetos de cabeamento subterrâneo.,Cabos danificados,baixa,sintetico
+Uma placa pesada caiu sobre um motociclista.,Sinalização vertical,alta,sintetico
+Um suporte de sinalização está desabando sobre os veículos.,Sinalização vertical,alta,sintetico
+Uma placa de pare está escondida por galhos.,Sinalização vertical,media,sintetico
+Uma placa de trânsito está ilegível em um cruzamento.,Sinalização vertical,media,sintetico
+Sugiro instalar placas informativas em uma praça.,Sinalização vertical,baixa,sintetico
+Gostaria de melhorar o desenho das placas turísticas.,Sinalização vertical,baixa,sintetico

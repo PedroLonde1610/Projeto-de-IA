@@ -1,0 +1,30 @@
+{
+  "modo": "lexico",
+  "quantidade": 557,
+  "acuracia": 0.8025134649910234,
+  "macro_f1": 0.7970260864848555,
+  "recall_alta": 0.8248587570621468,
+  "matriz_confusao": [
+    [
+      146,
+      28,
+      3
+    ],
+    [
+      38,
+      120,
+      22
+    ],
+    [
+      6,
+      13,
+      181
+    ]
+  ],
+  "classes": [
+    "alta",
+    "media",
+    "baixa"
+  ],
+  "avaliacao": "GroupKFold por assunto em dados sinteticos"
+}

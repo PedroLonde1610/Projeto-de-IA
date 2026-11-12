@@ -1,0 +1,30 @@
+{
+  "modo": "semantico",
+  "quantidade": 557,
+  "acuracia": 0.9066427289048474,
+  "macro_f1": 0.903093325277471,
+  "recall_alta": 0.9322033898305084,
+  "matriz_confusao": [
+    [
+      165,
+      12,
+      0
+    ],
+    [
+      30,
+      144,
+      6
+    ],
+    [
+      0,
+      4,
+      196
+    ]
+  ],
+  "classes": [
+    "alta",
+    "media",
+    "baixa"
+  ],
+  "avaliacao": "GroupKFold por assunto em dados sinteticos"
+}

@@ -1,0 +1,29 @@
+{
+  "tipo_avaliacao": "GroupKFold por assunto, 5 folds",
+  "quantidade_exemplos": 134,
+  "acuracia": 0.8582,
+  "macro_f1": 0.8577,
+  "classes": [
+    "alta",
+    "media",
+    "baixa"
+  ],
+  "matriz_confusao": [
+    [
+      39,
+      6,
+      0
+    ],
+    [
+      10,
+      33,
+      2
+    ],
+    [
+      1,
+      0,
+      43
+    ]
+  ],
+  "observacao": "Avaliacao preliminar em dados sinteticos."
+}

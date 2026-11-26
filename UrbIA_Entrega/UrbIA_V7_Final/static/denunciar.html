@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denunciar · UrbIA</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header id="topo"></header>
+<main><h1>Nova denúncia</h1>
+<p class="suave">Quanto mais detalhes, melhor a classificação.</p>
+<form id="f" novalidate>
+<label>Tipo de problema<select id="categoria" required></select></label>
+<label>Endereço ou ponto de referência<input id="endereco" maxlength="150" placeholder="Ex.: Rua das Flores, 120, perto da escola"></label>
+<label>O que está acontecendo?<textarea id="texto" maxlength="1000" placeholder="Ex.: Um poste caiu e há fios expostos na calçada."></textarea>
+<small id="cont">0 / 1000</small></label>
+<div><button class="btn" id="btn">Enviar denúncia</button></div>
+</form>
+<div id="erro" class="erro" hidden role="alert"></div>
+<div id="resultado" aria-live="polite"></div></main>
+<footer id="rodape"></footer>
+<script src="js/app.js"></script>
+<script>
+api("/api/categorias").then(c => $("#categoria").innerHTML = c.map(x => `<option>${esc(x)}</option>`).join(""))
+  .catch(e => { $("#erro").hidden = false; $("#erro").textContent = e.message; });
+$("#texto").oninput = e => $("#cont").textContent = `${e.target.value.length} / 1000`;
+$("#f").onsubmit = async ev => {
+  ev.preventDefault();
+  const erro = $("#erro"), btn = $("#btn");
+  erro.hidden = true; $("#resultado").innerHTML = "";
+  btn.disabled = true; btn.textContent = "Classificando...";
+  try {
+    const d = await api("/api/denuncias", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({categoria: $("#categoria").value, endereco: $("#endereco").value, texto: $("#texto").value})});
+    $("#resultado").innerHTML = `<div class="card ${d.prioridade}"><h2>Denúncia #${d.id} registrada</h2><p>${badge(d.prioridade)}</p>
+      <p class="suave">Pontuações: ${Object.entries(d.pontuacoes).map(([c,p]) => `${NOME[c]} ${(p*100).toFixed(0)}%`).join(" · ")}. Não são probabilidades calibradas.</p>
+      <a href="denuncias.html">Ver todas as denúncias</a></div>`;
+    $("#f").reset(); $("#cont").textContent = "0 / 1000";
+  } catch (e) { erro.hidden = false; erro.textContent = e.message; }
+  finally { btn.disabled = false; btn.textContent = "Enviar denúncia"; }
+};
+</script>
+</body></html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre · UrbIA</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header id="topo"></header>
+<main><h1>Sobre o UrbIA</h1>
+<p>O UrbIA é um projeto da disciplina de Inteligência Artificial (SIN 323) da Universidade Federal de Viçosa. Ele recebe denúncias de infraestrutura urbana escritas em português e estima a prioridade: alta, média ou baixa.</p>
+<h2>Como a IA decide</h2>
+<p>O texto passa por duas análises: uma de palavras e expressões (TF-IDF) e outra de significado (MiniLM multilíngue). Um classificador de regressão logística combina as duas e escolhe a prioridade com maior pontuação.</p>
+<h2>Limitações</h2>
+<p>O modelo foi treinado com dados sintéticos. Em 90 denúncias de teste, acertou 91,11%, mas classificou 5 de 30 casos graves como prioridade média. As pontuações não são probabilidades calibradas, e as previsões não substituem a avaliação de técnicos ou de órgãos públicos.</p>
+<p class="aviso">Em emergência, ligue 193 (Bombeiros) ou 199 (Defesa Civil).</p></main>
+<footer id="rodape"></footer>
+<script src="js/app.js"></script>
+
+</body></html>

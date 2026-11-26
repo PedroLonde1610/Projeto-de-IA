@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denúncias · UrbIA</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header id="topo"></header>
+<main><h1>Denúncias registradas</h1>
+<div class="filtros" id="filtros"></div>
+<div id="erro" class="erro" hidden role="alert"></div>
+<div id="lista" aria-live="polite">Carregando...</div></main>
+<footer id="rodape"></footer>
+<script src="js/app.js"></script>
+<script>
+const OPC = [["", "Todas"], ["alta", "Alta"], ["media", "Média"], ["baixa", "Baixa"]];
+let filtro = "";
+const mostrarErro = m => { $("#erro").hidden = false; $("#erro").textContent = m; };
+
+async function carregar(p = filtro) {
+  filtro = p;
+  $("#filtros").innerHTML = OPC.map(([v,t]) => `<button data-v="${v}" aria-pressed="${v===p}">${t}</button>`).join("");
+  document.querySelectorAll("#filtros button").forEach(b => b.onclick = () => carregar(b.dataset.v));
+  $("#erro").hidden = true;
+  try {
+    const d = await api("/api/denuncias" + (p ? `?prioridade=${p}` : ""));
+    $("#lista").innerHTML = d.length ? d.map(x => `<article class="card ${esc(x.prioridade)} ${x.resolvida ? "resolvida" : ""}">
+      ${badge(x.prioridade)}${x.resolvida ? '<span class="selo">Resolvida</span>' : ""}
+      <h3>${esc(x.categoria)}</h3><p class="meta">${esc(x.endereco)} · ${dataBR(x.criada_em)} · #${x.id}</p><p>${esc(x.texto)}</p>
+      <div class="acoes">
+        <button data-acao="resolver" data-id="${x.id}" data-resolvida="${x.resolvida}">${x.resolvida ? "Reabrir" : "Marcar como resolvida"}</button>
+        <button class="apagar" data-acao="apagar" data-id="${x.id}">Apagar</button>
+      </div></article>`).join("")
+      : `<p>Nenhuma denúncia por aqui. <a href="denunciar.html">Registre a primeira.</a></p>`;
+  } catch (e) { $("#lista").innerHTML = ""; mostrarErro(e.message); }
+}
+
+$("#lista").onclick = async ev => {
+  const b = ev.target.closest("button[data-acao]");
+  if (!b) return;
+  const id = b.dataset.id;
+  if (b.dataset.acao === "apagar" && !confirm(`Apagar a denúncia #${id}? Esta ação não pode ser desfeita.`)) return;
+  b.disabled = true;
+  try {
+    if (b.dataset.acao === "apagar") await api(`/api/denuncias/${id}`, {method: "DELETE"});
+    else await api(`/api/denuncias/${id}`, {method: "PATCH", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({resolvida: b.dataset.resolvida !== "true"})});
+    await carregar();
+  } catch (e) { mostrarErro(e.message); b.disabled = false; }
+};
+carregar("");
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel · UrbIA</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header id="topo"></header>
+<main><h1>Painel</h1>
+<div id="erro" class="erro" hidden role="alert"></div>
+<p class="suave">Total de denúncias</p><div class="total" id="total">–</div>
+<h2 style="margin-top:2rem">Por prioridade</h2><div id="pri"></div>
+<h2 style="margin-top:2rem">Por tipo de problema</h2><div id="cat"></div></main>
+<footer id="rodape"></footer>
+<script src="js/app.js"></script>
+<script>
+const barra = (nome, n, max, cls="") => `<div class="linha-barra"><span>${nome}</span><div class="trilho"><i class="${cls}" style="width:${max ? n/max*100 : 0}%"></i></div><b>${n}</b></div>`;
+api("/api/estatisticas").then(d => {
+  $("#total").textContent = d.total;
+  $("#pri").innerHTML = ["alta","media","baixa"].map(p => barra(NOME[p], d.prioridades[p] || 0, d.total, p)).join("");
+  const mx = Math.max(0, ...Object.values(d.categorias));
+  $("#cat").innerHTML = Object.entries(d.categorias).map(([c,n]) => barra(esc(c), n, mx)).join("") || "<p>Ainda não há dados.</p>";
+}).catch(e => { $("#erro").hidden = false; $("#erro").textContent = e.message; });
+</script>
+</body></html>

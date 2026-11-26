@@ -52,6 +52,10 @@ Desenvolver uma solução funcional que receba uma denúncia urbana em linguagem
 | NumPy | Operações numéricas |
 | SciPy | Combinação de matrizes |
 | Joblib | Persistência do classificador |
+| FastAPI | Backend e API da interface web |
+| Uvicorn | Servidor para executar o backend |
+| SQLite | Armazenamento das denúncias registradas |
+| HTML, CSS e JavaScript | Interface web |
 
 O modelo de linguagem utilizado é:
 
@@ -124,7 +128,16 @@ UrbIA_V7_Final/
 ├── requirements.txt
 ├── urbia_v7.py
 ├── testar_semantico.py
-│
+├── app.py                 # backend FastAPI
+├── static/                # interface web
+│   ├── index.html
+│   ├── denunciar.html
+│   ├── denuncias.html
+│   ├── painel.html
+│   ├── sobre.html
+│   ├── css/style.css
+│   └── js/app.js
+├── denuncias.db
 ├── dados/
 │   ├── denuncias_v4.csv
 │   └── avaliacao_final_urbia.csv
@@ -575,6 +588,8 @@ A versão V7 apresenta limitações importantes:
 - Dificuldade com relatos ambíguos ou situações pouco representadas.
 - Sensibilidade à composição dos dados de treinamento.
 - Pontuações que não representam probabilidades de risco calibradas ou garantidas.
+- A interface não possui autenticação: qualquer pessoa pode marcar como resolvida ou apagar denúncias.
+- As denúncias são guardadas em SQLite local, adequado a demonstração, não a uso em produção.
 
 O sistema não deve ser utilizado como mecanismo autônomo de atendimento emergencial.
 
@@ -609,8 +624,85 @@ Como possibilidades de evolução do UrbIA, destacam-se:
 - Implementar mecanismos de revisão humana.
 - Integrar o classificador a uma interface de atendimento.
 - Estudar a generalização em diferentes municípios.
+- Integrar o classificador a uma interface de atendimento
+- Evoluir a interface com autenticação, mapa e anexo de fotos
 
-## 16. Conclusão
+## 16. Interface web
+
+A interface permite registrar denúncias e acompanhar sua prioridade, usando o modelo V7 por meio de um backend FastAPI.
+
+### 16.1. Funcionalidades
+
+| Página | Função |
+|---|---|
+| Início | Apresentação do sistema e acesso rápido |
+| Denunciar | Formulário com tipo de problema, endereço e descrição. Exibe a prioridade calculada |
+| Denúncias | Lista as denúncias, com filtro por prioridade. Permite marcar como resolvida (ou reabrir) e apagar |
+| Painel | Total de denúncias e gráficos por prioridade e por tipo de problema |
+| Sobre | Explicação da IA, métricas e limitações |
+
+### 16.2. Como executar
+
+Com o ambiente virtual ativado e as dependências instaladas
+(`python -m pip install -r requirements.txt`), na pasta `UrbIA_V7_Final`:
+
+```powershell
+python -m uvicorn app:app --reload
+```
+
+Acesse `http://127.0.0.1:8000`. A documentação interativa da API fica em `http://127.0.0.1:8000/docs`.
+
+O arquivo `denuncias.db` é criado automaticamente na primeira execução. Para limpar os dados de teste, pare o servidor e apague esse arquivo.
+
+### 16.3. Endpoints da API
+
+| Método | Rota | Descrição |
+|---|---|---|
+| POST | /api/classificar | Classifica um texto sem salvá-lo |
+| GET | /api/categorias | Lista os tipos de problema |
+| POST | /api/denuncias | Valida, classifica e salva uma denúncia |
+| GET | /api/denuncias | Lista denúncias (filtro opcional `?prioridade=alta`) |
+| PATCH | /api/denuncias/{id} | Marca como resolvida ou reabre |
+| DELETE | /api/denuncias/{id} | Apaga uma denúncia |
+| GET | /api/estatisticas | Contagens para o painel |
+| GET | /api/saude | Informa se o modelo foi carregado |
+
+### 16.4. Tratamento de entradas inválidas e erros
+
+| Situação | Resposta |
+|---|---|
+| Descrição com menos de 10 ou mais de 1000 caracteres | 422 com mensagem na tela |
+| Endereço com menos de 5 ou mais de 150 caracteres | 422 com mensagem na tela |
+| Tipo de problema fora da lista | 422 |
+| Denúncia inexistente (resolver ou apagar) | 404 |
+| Modelo não carregado | 503 |
+| Falha ao classificar | 500 |
+| Servidor desligado | Mensagem de conexão na interface |
+
+Os textos exibidos na página são escapados, o que impede a injeção de HTML por meio das denúncias.
+
+### 16.5. Testes realizados
+
+(Preencha com os resultados reais.)
+
+| Caso | Entrada | Esperado | Resultado |
+|---|---|---|---|
+| Alta | "Um poste caiu e há fios expostos na calçada." | Alta | |
+| Média | "Há um buraco na rua dificultando a passagem." | Média | |
+| Baixa | "Gostaria de solicitar a poda preventiva de uma árvore." | Baixa | |
+| Vazio | (campo em branco) | Erro de validação | |
+| Muito curto | "buraco" | Erro de validação | |
+| Muito longo | mais de 1000 caracteres | Erro de validação | |
+| Modelo ausente | renomear o `.joblib` | Aviso de modelo indisponível | |
+
+### 16.6. Limitações da interface
+
+- Não há autenticação: qualquer pessoa pode resolver ou apagar denúncias.
+- O banco SQLite é local e voltado para demonstração.
+- Endereço e tipo de problema são apenas registrados; o modelo classifica somente a descrição.
+- As pontuações exibidas não são probabilidades calibradas.
+
+## 17. Conclusão
 
 O UrbIA V7 demonstra a aplicação de Inteligência Artificial à classificação automática de denúncias urbanas utilizando uma arquitetura híbrida de representação textual.
 
